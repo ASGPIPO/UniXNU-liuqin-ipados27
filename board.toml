@@ -5,18 +5,17 @@ name = "liuqin"
 soc = "SM8475"
 soc_source = "sm8475"
 os_profile = "ipados-27.0.1-24A446"
-description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 12GB/512GB)"
+description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/128GB)"
 # Maps device package/ to tree/kits/sheng as required by build-sheng-source-storage.py.
 kit = "sheng"
 
 [userdata]
-# Measured on this 12GB + 512GB Xiaomi Pad 6 Pro (liuqin) via fastboot getvar all (2026-11-24):
+# Measured on this 8GB + 128GB Xiaomi Pad 6 Pro (liuqin) via adb (2026-12-17):
 #   logical-block-size = 0x1000 (4096 bytes)
-#   partition-size:userdata = 0x73D3DFB000 bytes (463.31 GiB = 0x73D3DFB 4 KiB sectors)
-# Standard liuqin LUN 0 GPT places userdata (sda35) at first_lba = 0x2A1600 (2758144):
-#   last_lba = 0x2A1600 + 0x73D3DFB - 1 = 0x76753FA (124212218)
+#   /dev/block/sda35 (userdata) = 113,596,411,904 bytes (105.79 GiB = 27,733,499 4 KiB sectors)
+# LUN 0 GPT: first_lba = 0x2A1600 (2758144), last_lba = 0x1D15CDA (30491642)
 first_lba = 2758144
-last_lba = 124212218
+last_lba = 30491642
 lba_bytes = 4096
 
 [components]
@@ -246,7 +245,7 @@ kernel_args = [
 tool = "scripts/build-boot-runtime.py"
 target = "ios27"
 build = "24A446"
-data_gib = 440
+data_gib = 80
 skip_setup = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
 wallpapers = ["ipados27", "ipados27-floating"]
@@ -263,10 +262,12 @@ CI_ENABLE_METAL_GPU = "0"
 [payload.adt]
 # Matches Apple iPad17,3 (0x8142) from profiles/os/ipados-27.0.1-24A446/profile.toml.
 chip_id = "8142"
-# 6.0 GiB managed span at 0x8DC000000..0xA60000000 + ~3.2 GiB outside high-DRAM adoption
-# (0x800000000..0x830000000 + 0x840000000..0x8DBE00000) via darwinboot-memory-outside (~9.2 GiB total).
-# Keep low 32-bit DDR (0x80000000..0x100000000) out of the outside table so the span stays <= 4 GiB.
-owned_memory_size = "0x180000000"
+# 8GB variant (0x180000000 high bank 0x800000000..0x980000000, abl.dts memory node):
+#   managed window 0x13FE00000 (5 GiB - 2 MiB) placed by DarwinWindowStart at 0x840004000 inside the
+#   0x840000000..0x97FF00000 run; the free runs below it (0x800000000..0x83AF00000 943 MiB and
+#   0x83B500000..0x83D300000 30 MiB; span 0.98 GiB <= 4 GiB) are adopted via darwinboot-memory-outside
+#   (~5.95 GiB total). Keep low 32-bit DDR (0x80000000..0x100000000) out of the outside table.
+owned_memory_size = "0x13FE00000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]

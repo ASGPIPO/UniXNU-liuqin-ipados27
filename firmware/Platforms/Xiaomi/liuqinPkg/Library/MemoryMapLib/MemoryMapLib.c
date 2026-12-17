@@ -1,5 +1,5 @@
 /** @file
-  Memory map of the Xiaomi Pad 6 Pro (liuqin, Qualcomm SM8475, 12GB variant).
+  Memory map of the Xiaomi Pad 6 Pro (liuqin, Qualcomm SM8475, 8GB variant).
 
   Low DDR reservations cross-checked against stock HyperOS uefiplat.cfg
   (OS3.0.7.0.VMYCNXM, MaxMemoryRegions 74). With LIUQIN_VENDOR_HW=0 (no vendor
@@ -47,16 +47,19 @@ gMemoryDescriptor[] = {
   {"Audio DMA",           0xF8000000,  0x00100000,  AddMem,    MEM_RES,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
   {"DXE Heap",            0xF8100000,  0x07B00000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
 
-  // High DRAM Regions (12GB Xiaomi Pad 6 Pro full high bank 0x800000000..0xA80000000 = 10.00 GiB):
-  // Place the 6.0 GiB managed window at the top (0x8E8000000..0xA80000000, +384 MiB headroom for
-  // UEFI top-down temp buffers during DarwinBoot) so DarwinWindowStart selects gPhysBase=0x8E8004000
-  // and all remaining high DRAM below gPhysBase (768 MiB + 2,686 MiB, span 3.62 GiB <= 4 GiB)
-  // is safely probed and adopted via darwinboot-memory-outside (~9.37 GiB / ~10.06 GB total).
-  {"DRAM High Low",       0x800000000, 0x30000000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
-  {"HYP Reserved",        0x830000000, 0x10000000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
-  {"DRAM High Outside",   0x840000000, 0xA7E00000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
-  {"Window Split Guard",  0x8E7E00000, 0x00200000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
-  {"DRAM High Main",      0x8E8000000, 0x198000000, AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
+  // High DRAM Regions (8GB Xiaomi Pad 6 Pro: 0x800000000..0x980000000 = 6.00 GiB, from this device's
+  // abl.dts memory node and ABL grants; the 12GB map's 0x830000000 HYP hole and 0x8E8000000 window do
+  // not exist here):
+  //   free 0x800000000..0x83AF00000 (943 MiB) and 0x83B500000..0x83D300000 (30 MiB) are adopted through
+  //   darwinboot-memory-outside. The managed window (owned_memory_size 0x13FE00000 = 5 GiB - 2 MiB) is
+  //   placed by DarwinWindowStart at 0x840004000 inside 0x840000000..0x97FF00000; the 1 MiB top
+  //   (0x97FF00000) stays reserved.
+  {"DRAM High Low",       0x800000000, 0x3AF00000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
+  {"DRAM Gap A",          0x83AF00000, 0x00600000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
+  {"DRAM High Low2",      0x83B500000, 0x01E00000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
+  {"DRAM Gap B",          0x83D300000, 0x02D00000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
+  {"DRAM High Main",      0x840000000, 0x13FF00000, AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
+  {"DRAM Top Reserved",   0x97FF00000, 0x00100000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
 
   // Other Memory Regions
   {"IMEM Base",           0x14680000,  0x0002A000,  NoHob,     MMAP_IO,      INITIALIZED,       Conv,       NS_DEVICE},

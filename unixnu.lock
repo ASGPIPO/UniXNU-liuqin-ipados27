@@ -9,8 +9,14 @@ commit = "e31e90a24c27ad6cbe981650d12a1a4124065b03"
 [source."IOStorageFamily"]
 commit = "7edb88fbae296fb7c8ce2f64e115e116e566d51c"
 
+[source."QcaBluetooth"]
+commit = "effe4ec5c57cd400a5f818b21c9903fef237edbc"
+
 [source."ShengUfs"]
 commit = "2b6638be3e5630969e316dd1755065542fcee505"
+
+[source."Sm8550Platform"]
+commit = "a9f45dc60c035084b95463781538380f4c3606c9"
 
 [source."corecrypto-2023"]
 commit = "11fba65b12d8830630e248dfa8344caf8b065f26"

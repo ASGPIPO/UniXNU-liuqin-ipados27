@@ -311,3 +311,13 @@ unixnu = "../UniXNU"
 
 [package.defconfig]
 "ipados-27.0.1-24A446" = "liuqin_ipados27_defconfig"
+
+# The macOS profile already includes the identical console hunks.
+[os_overrides."macos-27.3-26C5035r".kernel]
+config_fragments = ["arch:configs/common.config", "soc:configs/sm8475.config", "os:configs/macos.config"]
+patch_series = [
+  "arch:patches/xnu/series",
+  "soc:patches/xnu-12377/series",
+  "os:patches/xnu/series",
+  "device:patches/xnu-12377/series.macos",
+]

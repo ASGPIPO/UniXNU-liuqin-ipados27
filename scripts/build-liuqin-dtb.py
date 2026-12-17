@@ -25,12 +25,12 @@ def main():
 
     candidates = [
         Path(os.environ["UNIXNU_SM8475_DTS"]) if os.environ.get("UNIXNU_SM8475_DTS") else None,
-        device.parent / "UniXNU-sm8475-common/dts",
+        device / "soc/sm8475/dts",
         cwd / "dts",
     ]
     soc_dts = next((p for p in candidates if p and (p / "sm8475.dtsi").is_file()), None)
     if not soc_dts:
-        sys.exit("sm8475.dtsi not found; set UNIXNU_SM8475_DTS or keep ../UniXNU-sm8475-common beside UniXNU-liuqin")
+        sys.exit("sm8475.dtsi not found; set UNIXNU_SM8475_DTS or restore soc/sm8475/dts")
 
     primary = out_targets[0]
     primary.parent.mkdir(parents=True, exist_ok=True)

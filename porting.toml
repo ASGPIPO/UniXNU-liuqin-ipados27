@@ -3,12 +3,12 @@ schema_version = 1
 [device]
 name = "liuqin"
 soc = "SM8475"
-os_profile = "ipados-27.0.1-24A446"
-summary = "Xiaomi Pad 6 Pro (liuqin, Qualcomm SM8475, 12GB/512GB) running standalone iPadOS 27.0.1 (24A446, arm64e) under UniXNU Format 2 with Adreno 730 Metal, 440 GiB persistent APFS, QCA6490 Wi-Fi, 4xCS35L41 quad speakers, and NT36532 full-screen touch."
+os_profile = "macos-27.3-26C5035r"
+summary = "Experimental macOS 27.3 build for liuqin SM8475 8 GB / 128 GB. No macOS device verification. Area records below document the upstream iPadOS baseline only."
 
 [[area]]
 id = "configuration"
-status = "device-verified"
+status = "planned"
 components = ["ArmDTPlatform", "ArmCpu", "XnuPrelink", "DarwinBoot", "AppleKeyStoreState"]
 paths = ["board.toml", "feeds.toml", "configs/**", ".github/**", ".gitignore", "LICENSE", "local.toml.example", "README.md", "AGENTS.md", "package/.gitkeep", "soc/**", "patches/unixnu/**", "reports/**"]
 inputs = [
@@ -44,7 +44,7 @@ evidence = [
 
 [[area]]
 id = "firmware"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["firmware/**", "proprietary-files.txt", "scripts/prepare-uefi-overlay.*", "scripts/build-liuqin-dtb.*"]
 inputs = [
@@ -80,7 +80,7 @@ evidence = [
 
 [[area]]
 id = "cpu"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["package/CpuFreq*", "package/BoardClock*", "scripts/*armcpu*"]
 inputs = [
@@ -114,7 +114,7 @@ evidence = [
 
 [[area]]
 id = "memory"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["dts/**"]
 inputs = [
@@ -146,7 +146,7 @@ evidence = [
 
 [[area]]
 id = "storage"
-status = "device-verified"
+status = "planned"
 components = ["ShengUfs", "RamBlock", "VerifiedRoot", "VirtioMmioBlock"]
 paths = ["drivers/ShengUfs/**", "package/BootLog.*", "scripts/policies/**", "scripts/*ufs*", "scripts/*storage*", "scripts/*userdata*"]
 inputs = [
@@ -179,7 +179,7 @@ evidence = [
 
 [[area]]
 id = "display"
-status = "device-verified"
+status = "planned"
 components = ["GopFramebuffer"]
 paths = ["package/*Display*", "package/*Backlight*", "package/SoftwareAesProbe.cpp", "package/GeniI2c.*", "drivers/SoftwareAES/**", "scripts/*display*", "scripts/legacy-display-*.json", "scripts/software-aes-*.json"]
 inputs = [
@@ -213,7 +213,7 @@ evidence = [
 
 [[area]]
 id = "input"
-status = "device-verified"
+status = "planned"
 components = ["QcomGeniSpi"]
 paths = ["drivers/ShengNovatekTouch/**", "drivers/ShengHidInput/**", "drivers/QcomDwc3/**", "firmware/novatek/**", "package/*Touch*", "package/*Input*", "package/*Button*", "package/UsbProbe.cpp", "scripts/hid-device-*.json", "scripts/usb-*.json"]
 inputs = [
@@ -247,7 +247,7 @@ evidence = [
 
 [[area]]
 id = "gpu"
-status = "device-verified"
+status = "planned"
 components = ["Adreno740", "AdrenoMetal", "AirNir", "AdrenoFirmware", "AdrenoPM4", "ArmSmmu4K", "Sm8550Platform"]
 paths = ["drivers/Adreno*", "drivers/LiuqinAdreno/**", "package/*Adreno*", "scripts/*adreno*"]
 inputs = [
@@ -281,7 +281,7 @@ evidence = [
 
 [[area]]
 id = "network"
-status = "device-verified"
+status = "planned"
 components = ["QcaBluetooth"]
 paths = ["drivers/LiuqinWifi/**", "package/*Wifi*", "package/*Bluetooth*", "scripts/*ath11k*", "scripts/*bluetooth*", "firmware/qca6490/**", "firmware/bluetooth/**"]
 inputs = [
@@ -344,7 +344,7 @@ evidence = [
 
 [[area]]
 id = "audio"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["package/*Audio*", "package/*Adsp*", "package/LiuqinCs35l41.*", "package/ShengGpr.*", "hal/**", "scripts/*audio*"]
 inputs = [
@@ -375,7 +375,7 @@ evidence = [
 
 [[area]]
 id = "power"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["package/*Power*", "package/*Battery*", "package/*Thermal*", "scripts/*power*"]
 inputs = [
@@ -406,7 +406,7 @@ evidence = [
 
 [[area]]
 id = "packaging"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["scripts/package.sh", "patches/**"]
 inputs = [
@@ -438,7 +438,7 @@ evidence = [
 
 [[area]]
 id = "diagnostics"
-status = "device-verified"
+status = "planned"
 components = []
 paths = ["scripts/check-*", "scripts/read-liuqin-log.py", "package/*Diagnostic*", "unixnu.lock"]
 inputs = [

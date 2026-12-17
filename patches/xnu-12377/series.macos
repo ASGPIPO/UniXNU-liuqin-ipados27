@@ -1,4 +1,4 @@
-# Same device order as series. macos-verbose-text-console.patch is supplied by the OS.
+# Console and memory patches are supplied by the pinned macOS profile.
 linux-clang-ptrauth-auth-null.patch
 zzye-sheng-cpu-idle.patch
 zzyf-sheng-amp.patch
@@ -11,8 +11,3 @@ vmwait-dyld-pager-source-release.patch
 liuqin-appsync-runtime.patch
 sheng-appsync-user-trust.patch
 sheng-wifi-association-event.patch
-window-memory-excluded-ranges.patch
-payload-radix-root-at-startup.patch
-memwired-booter-size-accounting.patch
-platform-error-name-address.patch
-window-outside-memory-adoption.patch

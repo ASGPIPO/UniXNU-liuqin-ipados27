@@ -3,6 +3,13 @@ name: liuqin macOS 27.3 (8 GB)
 on:
   workflow_dispatch:
     inputs:
+      runner:
+        description: macOS host for arm64e cross-compilation
+        type: choice
+        default: macos-26
+        options:
+          - macos-26
+          - macos-26-intel
       steps:
         description: "Build scope: full (kernel + firmware + payload + boot.img) or kernel"
         required: false
@@ -30,7 +37,7 @@ defaults:
 
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 360
     env:
       UNIXNU_DEVICE: ${{ github.workspace }}/device
@@ -173,6 +180,20 @@ jobs:
                           image,seed,'--gib','80','--volume-uuid',uid],check=True)
           subprocess.run(['sudo','chown',str(os.getuid()),seed],check=True)
           PY
+
+      - name: Preserve encrypted Data seed if later steps fail
+        if: inputs.steps == 'full'
+        run: |
+          "$(brew --prefix openssl@3)/bin/openssl" cms -encrypt -aes256 -binary -stream -outform DER \
+            -in UniXNU/build/liuqin-data.dbr -out "$RUNNER_TEMP/data.dbr.cms" device/.github/build-output.pem
+
+      - uses: actions/upload-artifact@v4
+        if: inputs.steps == 'full'
+        with:
+          name: liuqin-macos27-data
+          path: ${{ runner.temp }}/data.dbr.cms
+          if-no-files-found: error
+          retention-days: 3
 
       - name: Build liuqin.dtb
         id: dtb

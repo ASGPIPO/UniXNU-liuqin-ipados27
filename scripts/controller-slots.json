@@ -1,0 +1,5602 @@
+[
+  {
+    "slot": 0,
+    "offset": "0x0",
+    "site": "0xfffffe000863d018",
+    "target": "0xfffffe000acb23dc",
+    "names": [
+      "__ZN20IOEthernetControllerD1Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3771",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 1,
+    "offset": "0x8",
+    "site": "0xfffffe000863d020",
+    "target": "0xfffffe000acb23e4",
+    "names": [
+      "__ZN20IOEthernetControllerD0Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x56b7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 2,
+    "offset": "0x10",
+    "site": "0xfffffe000863d028",
+    "target": "0xfffffe000c291be8",
+    "names": [
+      "__ZNK8OSObject7releaseEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbaa2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 3,
+    "offset": "0x18",
+    "site": "0xfffffe000863d030",
+    "target": "0xfffffe000c291bdc",
+    "names": [
+      "__ZNK8OSObject14getRetainCountEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3607",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 4,
+    "offset": "0x20",
+    "site": "0xfffffe000863d038",
+    "target": "0xfffffe000c291bac",
+    "names": [
+      "__ZNK8OSObject6retainEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2e4a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 5,
+    "offset": "0x28",
+    "site": "0xfffffe000863d040",
+    "target": "0xfffffe000c291b7c",
+    "names": [
+      "__ZNK8OSObject7releaseEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3a87",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 6,
+    "offset": "0x30",
+    "site": "0xfffffe000863d048",
+    "target": "0xfffffe000c2919e4",
+    "names": [
+      "__ZNK8OSObject9serializeEP11OSSerialize"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x89a9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 7,
+    "offset": "0x38",
+    "site": "0xfffffe000863d050",
+    "target": "0xfffffe000ac95744",
+    "names": [
+      "__ZNK20IOEthernetController12getMetaClassEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfffc",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 8,
+    "offset": "0x40",
+    "site": "0xfffffe000863d058",
+    "target": "0xfffffe000c28e570",
+    "names": [
+      "__ZNK15OSMetaClassBase9isEqualToEPKS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfc74",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 9,
+    "offset": "0x48",
+    "site": "0xfffffe000863d060",
+    "target": "0xfffffe000c291954",
+    "names": [
+      "__ZNK8OSObject12taggedRetainEPKv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5635",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 10,
+    "offset": "0x50",
+    "site": "0xfffffe000863d068",
+    "target": "0xfffffe000c291924",
+    "names": [
+      "__ZNK8OSObject13taggedReleaseEPKv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbe60",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 11,
+    "offset": "0x58",
+    "site": "0xfffffe000863d070",
+    "target": "0xfffffe000c2917c4",
+    "names": [
+      "__ZNK8OSObject13taggedReleaseEPKvi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x32e5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 12,
+    "offset": "0x60",
+    "site": "0xfffffe000863d078",
+    "target": "0xfffffe000c2edb3c",
+    "names": [
+      "__ZN9IOService8DispatchE5IORPC"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9209",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 13,
+    "offset": "0x68",
+    "site": "0xfffffe000863d080",
+    "target": "0xfffffe000c49443c",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase0Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb518",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 14,
+    "offset": "0x70",
+    "site": "0xfffffe000863d088",
+    "target": "0xfffffe000c494408",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase1Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x565f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 15,
+    "offset": "0x78",
+    "site": "0xfffffe000863d090",
+    "target": "0xfffffe000c4943d4",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase2Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xab6d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 16,
+    "offset": "0x80",
+    "site": "0xfffffe000863d098",
+    "target": "0xfffffe000c3d3c4c",
+    "names": [
+      "__ZN15OSMetaClassBase8DispatchE5IORPC"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8ee2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 17,
+    "offset": "0x88",
+    "site": "0xfffffe000863d0a0",
+    "target": "0xfffffe000c49436c",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase4Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x46e9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 18,
+    "offset": "0x90",
+    "site": "0xfffffe000863d0a8",
+    "target": "0xfffffe000c494338",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase5Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe986",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 19,
+    "offset": "0x98",
+    "site": "0xfffffe000863d0b0",
+    "target": "0xfffffe000c494304",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase6Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7ec6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 20,
+    "offset": "0xa0",
+    "site": "0xfffffe000863d0b8",
+    "target": "0xfffffe000c4942d0",
+    "names": [
+      "__ZN15OSMetaClassBase25_RESERVEDOSMetaClassBase7Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb1d4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 21,
+    "offset": "0xa8",
+    "site": "0xfffffe000863d0c0",
+    "target": "0xfffffe000c2917b8",
+    "names": [
+      "__ZN8OSObject4initEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4a6a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 22,
+    "offset": "0xb0",
+    "site": "0xfffffe000863d0c8",
+    "target": "0xfffffe000ac95b60",
+    "names": [
+      "__ZN20IOEthernetController4freeEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xedc5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 23,
+    "offset": "0xb8",
+    "site": "0xfffffe000863d0d0",
+    "target": "0xfffffe000c4948b8",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject0Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x112",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 24,
+    "offset": "0xc0",
+    "site": "0xfffffe000863d0d8",
+    "target": "0xfffffe000c49489c",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject1Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb5b6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 25,
+    "offset": "0xc8",
+    "site": "0xfffffe000863d0e0",
+    "target": "0xfffffe000c494880",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject2Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2429",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 26,
+    "offset": "0xd0",
+    "site": "0xfffffe000863d0e8",
+    "target": "0xfffffe000c494864",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject3Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x69d8",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 27,
+    "offset": "0xd8",
+    "site": "0xfffffe000863d0f0",
+    "target": "0xfffffe000c494848",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject4Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x682c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 28,
+    "offset": "0xe0",
+    "site": "0xfffffe000863d0f8",
+    "target": "0xfffffe000c49482c",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject5Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7886",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 29,
+    "offset": "0xe8",
+    "site": "0xfffffe000863d100",
+    "target": "0xfffffe000c494810",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject6Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1f38",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 30,
+    "offset": "0xf0",
+    "site": "0xfffffe000863d108",
+    "target": "0xfffffe000c4947f4",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject7Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3b4b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 31,
+    "offset": "0xf8",
+    "site": "0xfffffe000863d110",
+    "target": "0xfffffe000c4947d8",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject8Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb785",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 32,
+    "offset": "0x100",
+    "site": "0xfffffe000863d118",
+    "target": "0xfffffe000c4947bc",
+    "names": [
+      "__ZN8OSObject18_RESERVEDOSObject9Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe3f2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 33,
+    "offset": "0x108",
+    "site": "0xfffffe000863d120",
+    "target": "0xfffffe000c4947a0",
+    "names": [
+      "__ZN8OSObject19_RESERVEDOSObject10Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5a9b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 34,
+    "offset": "0x110",
+    "site": "0xfffffe000863d128",
+    "target": "0xfffffe000c494784",
+    "names": [
+      "__ZN8OSObject19_RESERVEDOSObject11Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfb88",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 35,
+    "offset": "0x118",
+    "site": "0xfffffe000863d130",
+    "target": "0xfffffe000c494768",
+    "names": [
+      "__ZN8OSObject19_RESERVEDOSObject12Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9439",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 36,
+    "offset": "0x120",
+    "site": "0xfffffe000863d138",
+    "target": "0xfffffe000c49474c",
+    "names": [
+      "__ZN8OSObject19_RESERVEDOSObject13Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x69d2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 37,
+    "offset": "0x128",
+    "site": "0xfffffe000863d140",
+    "target": "0xfffffe000c494730",
+    "names": [
+      "__ZN8OSObject19_RESERVEDOSObject14Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3c13",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 38,
+    "offset": "0x130",
+    "site": "0xfffffe000863d148",
+    "target": "0xfffffe000c494714",
+    "names": [
+      "__ZN8OSObject19_RESERVEDOSObject15Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7d04",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 39,
+    "offset": "0x138",
+    "site": "0xfffffe000863d150",
+    "target": "0xfffffe000c3160b4",
+    "names": [
+      "__ZNK15IORegistryEntry12copyPropertyEPKcPK15IORegistryPlanej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5c68",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 40,
+    "offset": "0x140",
+    "site": "0xfffffe000863d158",
+    "target": "0xfffffe000c315ecc",
+    "names": [
+      "__ZNK15IORegistryEntry12copyPropertyEPK8OSStringPK15IORegistryPlanej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6a10",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 41,
+    "offset": "0x148",
+    "site": "0xfffffe000863d160",
+    "target": "0xfffffe000c315ce4",
+    "names": [
+      "__ZNK15IORegistryEntry12copyPropertyEPK8OSSymbolPK15IORegistryPlanej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7a2a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 42,
+    "offset": "0x150",
+    "site": "0xfffffe000863d168",
+    "target": "0xfffffe000c315c20",
+    "names": [
+      "__ZNK15IORegistryEntry15copyParentEntryEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xaf75",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 43,
+    "offset": "0x158",
+    "site": "0xfffffe000863d170",
+    "target": "0xfffffe000c315b5c",
+    "names": [
+      "__ZNK15IORegistryEntry14copyChildEntryEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x137e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 44,
+    "offset": "0x160",
+    "site": "0xfffffe000863d178",
+    "target": "0xfffffe000c315a8c",
+    "names": [
+      "__ZN15IORegistryEntry17runPropertyActionEPFiP8OSObjectPvS2_S2_S2_ES1_S2_S2_S2_S2_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x655",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 45,
+    "offset": "0x168",
+    "site": "0xfffffe000863d180",
+    "target": "0xfffffe000c4960b4",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry0Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb634",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 46,
+    "offset": "0x170",
+    "site": "0xfffffe000863d188",
+    "target": "0xfffffe000c496098",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry1Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd8c1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 47,
+    "offset": "0x178",
+    "site": "0xfffffe000863d190",
+    "target": "0xfffffe000c49607c",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry2Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf903",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 48,
+    "offset": "0x180",
+    "site": "0xfffffe000863d198",
+    "target": "0xfffffe000c496060",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry3Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7094",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 49,
+    "offset": "0x188",
+    "site": "0xfffffe000863d1a0",
+    "target": "0xfffffe000c496044",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry4Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x29d3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 50,
+    "offset": "0x190",
+    "site": "0xfffffe000863d1a8",
+    "target": "0xfffffe000c496028",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry5Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8344",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 51,
+    "offset": "0x198",
+    "site": "0xfffffe000863d1b0",
+    "target": "0xfffffe000c49600c",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry6Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4e01",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 52,
+    "offset": "0x1a0",
+    "site": "0xfffffe000863d1b8",
+    "target": "0xfffffe000c495ff0",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry7Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x103",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 53,
+    "offset": "0x1a8",
+    "site": "0xfffffe000863d1c0",
+    "target": "0xfffffe000c495fd4",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry8Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2aaf",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 54,
+    "offset": "0x1b0",
+    "site": "0xfffffe000863d1c8",
+    "target": "0xfffffe000c495fb8",
+    "names": [
+      "__ZN15IORegistryEntry25_RESERVEDIORegistryEntry9Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xaa49",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 55,
+    "offset": "0x1b8",
+    "site": "0xfffffe000863d1d0",
+    "target": "0xfffffe000c495f9c",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry10Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x93ad",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 56,
+    "offset": "0x1c0",
+    "site": "0xfffffe000863d1d8",
+    "target": "0xfffffe000c495f80",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry11Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1fd6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 57,
+    "offset": "0x1c8",
+    "site": "0xfffffe000863d1e0",
+    "target": "0xfffffe000c495f64",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry12Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xeab2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 58,
+    "offset": "0x1d0",
+    "site": "0xfffffe000863d1e8",
+    "target": "0xfffffe000c495f48",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry13Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1e42",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 59,
+    "offset": "0x1d8",
+    "site": "0xfffffe000863d1f0",
+    "target": "0xfffffe000c495f2c",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry14Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd6df",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 60,
+    "offset": "0x1e0",
+    "site": "0xfffffe000863d1f8",
+    "target": "0xfffffe000c495f10",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry15Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8d1b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 61,
+    "offset": "0x1e8",
+    "site": "0xfffffe000863d200",
+    "target": "0xfffffe000c495ef4",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry16Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfaa7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 62,
+    "offset": "0x1f0",
+    "site": "0xfffffe000863d208",
+    "target": "0xfffffe000c495ed8",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry17Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9bb1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 63,
+    "offset": "0x1f8",
+    "site": "0xfffffe000863d210",
+    "target": "0xfffffe000c495ebc",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry18Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6307",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 64,
+    "offset": "0x200",
+    "site": "0xfffffe000863d218",
+    "target": "0xfffffe000c495ea0",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry19Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf467",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 65,
+    "offset": "0x208",
+    "site": "0xfffffe000863d220",
+    "target": "0xfffffe000c495e84",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry20Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4f9e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 66,
+    "offset": "0x210",
+    "site": "0xfffffe000863d228",
+    "target": "0xfffffe000c495e68",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry21Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xca63",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 67,
+    "offset": "0x218",
+    "site": "0xfffffe000863d230",
+    "target": "0xfffffe000c495e4c",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry22Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb616",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 68,
+    "offset": "0x220",
+    "site": "0xfffffe000863d238",
+    "target": "0xfffffe000c495e30",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry23Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfc65",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 69,
+    "offset": "0x228",
+    "site": "0xfffffe000863d240",
+    "target": "0xfffffe000c495e14",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry24Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xcd21",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 70,
+    "offset": "0x230",
+    "site": "0xfffffe000863d248",
+    "target": "0xfffffe000c495df8",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry25Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xaeb2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 71,
+    "offset": "0x238",
+    "site": "0xfffffe000863d250",
+    "target": "0xfffffe000c495ddc",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry26Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb713",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 72,
+    "offset": "0x240",
+    "site": "0xfffffe000863d258",
+    "target": "0xfffffe000c495dc0",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry27Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa726",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 73,
+    "offset": "0x248",
+    "site": "0xfffffe000863d260",
+    "target": "0xfffffe000c495da4",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry28Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1e4b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 74,
+    "offset": "0x250",
+    "site": "0xfffffe000863d268",
+    "target": "0xfffffe000c495d88",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry29Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8cad",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 75,
+    "offset": "0x258",
+    "site": "0xfffffe000863d270",
+    "target": "0xfffffe000c495d6c",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry30Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6e18",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 76,
+    "offset": "0x260",
+    "site": "0xfffffe000863d278",
+    "target": "0xfffffe000c495d50",
+    "names": [
+      "__ZN15IORegistryEntry26_RESERVEDIORegistryEntry31Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7974",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 77,
+    "offset": "0x268",
+    "site": "0xfffffe000863d280",
+    "target": "0xfffffe000ac95998",
+    "names": [
+      "__ZN20IOEthernetController4initEP12OSDictionary"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x43aa",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 78,
+    "offset": "0x270",
+    "site": "0xfffffe000863d288",
+    "target": "0xfffffe000c315654",
+    "names": [
+      "__ZN15IORegistryEntry16setPropertyTableEP12OSDictionary"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x12e9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 79,
+    "offset": "0x278",
+    "site": "0xfffffe000863d290",
+    "target": "0xfffffe000c3154d4",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPK8OSSymbolP8OSObject"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4578",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 80,
+    "offset": "0x280",
+    "site": "0xfffffe000863d298",
+    "target": "0xfffffe000c315444",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPK8OSStringP8OSObject"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4275",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 81,
+    "offset": "0x288",
+    "site": "0xfffffe000863d2a0",
+    "target": "0xfffffe000c3153b4",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPKcP8OSObject"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xff53",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 82,
+    "offset": "0x290",
+    "site": "0xfffffe000863d2a8",
+    "target": "0xfffffe000c3152f4",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPKcS1_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1814",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 83,
+    "offset": "0x298",
+    "site": "0xfffffe000863d2b0",
+    "target": "0xfffffe000c31522c",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPKcb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x122e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 84,
+    "offset": "0x2a0",
+    "site": "0xfffffe000863d2b8",
+    "target": "0xfffffe000c315100",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPKcyj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x13f6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 85,
+    "offset": "0x2a8",
+    "site": "0xfffffe000863d2c0",
+    "target": "0xfffffe000c314fd4",
+    "names": [
+      "__ZN15IORegistryEntry11setPropertyEPKcPvj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1d35",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 86,
+    "offset": "0x2b0",
+    "site": "0xfffffe000863d2c8",
+    "target": "0xfffffe000c314f24",
+    "names": [
+      "__ZN15IORegistryEntry14removePropertyEPK8OSSymbol"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xacb1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 87,
+    "offset": "0x2b8",
+    "site": "0xfffffe000863d2d0",
+    "target": "0xfffffe000c314ea0",
+    "names": [
+      "__ZN15IORegistryEntry14removePropertyEPK8OSString"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7eb0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 88,
+    "offset": "0x2c0",
+    "site": "0xfffffe000863d2d8",
+    "target": "0xfffffe000c314e1c",
+    "names": [
+      "__ZN15IORegistryEntry14removePropertyEPKc"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1262",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 89,
+    "offset": "0x2c8",
+    "site": "0xfffffe000863d2e0",
+    "target": "0xfffffe000c314d68",
+    "names": [
+      "__ZNK15IORegistryEntry11getPropertyEPK8OSSymbol"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x82eb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 90,
+    "offset": "0x2d0",
+    "site": "0xfffffe000863d2e8",
+    "target": "0xfffffe000c314ce8",
+    "names": [
+      "__ZNK15IORegistryEntry11getPropertyEPK8OSString"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x164e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 91,
+    "offset": "0x2d8",
+    "site": "0xfffffe000863d2f0",
+    "target": "0xfffffe000c314c68",
+    "names": [
+      "__ZNK15IORegistryEntry11getPropertyEPKc"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x37a5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 92,
+    "offset": "0x2e0",
+    "site": "0xfffffe000863d2f8",
+    "target": "0xfffffe000c314a80",
+    "names": [
+      "__ZNK15IORegistryEntry11getPropertyEPK8OSSymbolPK15IORegistryPlanej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb659",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 93,
+    "offset": "0x2e8",
+    "site": "0xfffffe000863d300",
+    "target": "0xfffffe000c314898",
+    "names": [
+      "__ZNK15IORegistryEntry11getPropertyEPK8OSStringPK15IORegistryPlanej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6c51",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 94,
+    "offset": "0x2f0",
+    "site": "0xfffffe000863d308",
+    "target": "0xfffffe000c3146b0",
+    "names": [
+      "__ZNK15IORegistryEntry11getPropertyEPKcPK15IORegistryPlanej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa20f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 95,
+    "offset": "0x2f8",
+    "site": "0xfffffe000863d310",
+    "target": "0xfffffe000c3145d4",
+    "names": [
+      "__ZNK15IORegistryEntry12copyPropertyEPK8OSSymbol"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb3b6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 96,
+    "offset": "0x300",
+    "site": "0xfffffe000863d318",
+    "target": "0xfffffe000c3144f8",
+    "names": [
+      "__ZNK15IORegistryEntry12copyPropertyEPK8OSString"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6bcb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 97,
+    "offset": "0x308",
+    "site": "0xfffffe000863d320",
+    "target": "0xfffffe000c31441c",
+    "names": [
+      "__ZNK15IORegistryEntry12copyPropertyEPKc"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5a20",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 98,
+    "offset": "0x310",
+    "site": "0xfffffe000863d328",
+    "target": "0xfffffe000c3142d8",
+    "names": [
+      "__ZNK15IORegistryEntry24dictionaryWithPropertiesEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5062",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 99,
+    "offset": "0x318",
+    "site": "0xfffffe000863d330",
+    "target": "0xfffffe000c32cae8",
+    "names": [
+      "__ZNK9IOService19serializePropertiesEP11OSSerialize"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 100,
+    "offset": "0x320",
+    "site": "0xfffffe000863d338",
+    "target": "0xfffffe000c3141c0",
+    "names": [
+      "__ZN15IORegistryEntry13setPropertiesEP8OSObject"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7c85",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 101,
+    "offset": "0x328",
+    "site": "0xfffffe000863d340",
+    "target": "0xfffffe000c313f88",
+    "names": [
+      "__ZNK15IORegistryEntry17getParentIteratorEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8a26",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 102,
+    "offset": "0x330",
+    "site": "0xfffffe000863d348",
+    "target": "0xfffffe000c313dc8",
+    "names": [
+      "__ZNK15IORegistryEntry14applyToParentsEPFvPS_PvES1_PK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3539",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 103,
+    "offset": "0x338",
+    "site": "0xfffffe000863d350",
+    "target": "0xfffffe000c313d60",
+    "names": [
+      "__ZNK15IORegistryEntry14getParentEntryEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x688b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 104,
+    "offset": "0x340",
+    "site": "0xfffffe000863d358",
+    "target": "0xfffffe000c313b28",
+    "names": [
+      "__ZNK15IORegistryEntry16getChildIteratorEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1e60",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 105,
+    "offset": "0x348",
+    "site": "0xfffffe000863d360",
+    "target": "0xfffffe000c313968",
+    "names": [
+      "__ZNK15IORegistryEntry15applyToChildrenEPFvPS_PvES1_PK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1955",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 106,
+    "offset": "0x350",
+    "site": "0xfffffe000863d368",
+    "target": "0xfffffe000c313900",
+    "names": [
+      "__ZNK15IORegistryEntry13getChildEntryEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x689",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 107,
+    "offset": "0x358",
+    "site": "0xfffffe000863d370",
+    "target": "0xfffffe000c313720",
+    "names": [
+      "__ZNK15IORegistryEntry7isChildEPS_PK15IORegistryPlaneb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc256",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 108,
+    "offset": "0x360",
+    "site": "0xfffffe000863d378",
+    "target": "0xfffffe000c313540",
+    "names": [
+      "__ZNK15IORegistryEntry8isParentEPS_PK15IORegistryPlaneb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa383",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 109,
+    "offset": "0x368",
+    "site": "0xfffffe000863d380",
+    "target": "0xfffffe000c313320",
+    "names": [
+      "__ZNK15IORegistryEntry7inPlaneEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf021",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 110,
+    "offset": "0x370",
+    "site": "0xfffffe000863d388",
+    "target": "0xfffffe000c313160",
+    "names": [
+      "__ZNK15IORegistryEntry8getDepthEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1f0a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 111,
+    "offset": "0x378",
+    "site": "0xfffffe000863d390",
+    "target": "0xfffffe000c312d58",
+    "names": [
+      "__ZN15IORegistryEntry14attachToParentEPS_PK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb4bb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 112,
+    "offset": "0x380",
+    "site": "0xfffffe000863d398",
+    "target": "0xfffffe000c312b9c",
+    "names": [
+      "__ZN15IORegistryEntry16detachFromParentEPS_PK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8ffc",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 113,
+    "offset": "0x388",
+    "site": "0xfffffe000863d3a0",
+    "target": "0xfffffe000c312a04",
+    "names": [
+      "__ZN15IORegistryEntry13attachToChildEPS_PK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb5b9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 114,
+    "offset": "0x390",
+    "site": "0xfffffe000863d3a8",
+    "target": "0xfffffe000c312848",
+    "names": [
+      "__ZN15IORegistryEntry15detachFromChildEPS_PK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8764",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 115,
+    "offset": "0x398",
+    "site": "0xfffffe000863d3b0",
+    "target": "0xfffffe000c312728",
+    "names": [
+      "__ZN15IORegistryEntry11detachAboveEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5d96",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 116,
+    "offset": "0x3a0",
+    "site": "0xfffffe000863d3b8",
+    "target": "0xfffffe000c311b64",
+    "names": [
+      "__ZN15IORegistryEntry9detachAllEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x80d9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 117,
+    "offset": "0x3a8",
+    "site": "0xfffffe000863d3c0",
+    "target": "0xfffffe000c311a38",
+    "names": [
+      "__ZNK15IORegistryEntry7getNameEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc9c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 118,
+    "offset": "0x3b0",
+    "site": "0xfffffe000863d3c8",
+    "target": "0xfffffe000c311910",
+    "names": [
+      "__ZNK15IORegistryEntry8copyNameEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5d0a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 119,
+    "offset": "0x3b8",
+    "site": "0xfffffe000863d3d0",
+    "target": "0xfffffe000c311704",
+    "names": [
+      "__ZNK15IORegistryEntry12compareNamesEP8OSObjectPP8OSString"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xcbcc",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 120,
+    "offset": "0x3c0",
+    "site": "0xfffffe000863d3d8",
+    "target": "0xfffffe000c311624",
+    "names": [
+      "__ZNK15IORegistryEntry11compareNameEP8OSStringPS1_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x617d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 121,
+    "offset": "0x3c8",
+    "site": "0xfffffe000863d3e0",
+    "target": "0xfffffe000c311518",
+    "names": [
+      "__ZN15IORegistryEntry7setNameEPK8OSSymbolPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x848a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 122,
+    "offset": "0x3d0",
+    "site": "0xfffffe000863d3e8",
+    "target": "0xfffffe000c311470",
+    "names": [
+      "__ZN15IORegistryEntry7setNameEPKcPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2312",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 123,
+    "offset": "0x3d8",
+    "site": "0xfffffe000863d3f0",
+    "target": "0xfffffe000c3113dc",
+    "names": [
+      "__ZNK15IORegistryEntry11getLocationEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3540",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 124,
+    "offset": "0x3e0",
+    "site": "0xfffffe000863d3f8",
+    "target": "0xfffffe000c311308",
+    "names": [
+      "__ZNK15IORegistryEntry12copyLocationEPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc257",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 125,
+    "offset": "0x3e8",
+    "site": "0xfffffe000863d400",
+    "target": "0xfffffe000c311260",
+    "names": [
+      "__ZN15IORegistryEntry11setLocationEPK8OSSymbolPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3025",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 126,
+    "offset": "0x3f0",
+    "site": "0xfffffe000863d408",
+    "target": "0xfffffe000c3111b8",
+    "names": [
+      "__ZN15IORegistryEntry11setLocationEPKcPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9fc2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 127,
+    "offset": "0x3f8",
+    "site": "0xfffffe000863d410",
+    "target": "0xfffffe000c310828",
+    "names": [
+      "__ZNK15IORegistryEntry7getPathEPcPiPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5038",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 128,
+    "offset": "0x400",
+    "site": "0xfffffe000863d418",
+    "target": "0xfffffe000c3106e8",
+    "names": [
+      "__ZNK15IORegistryEntry16getPathComponentEPcPiPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc666",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 129,
+    "offset": "0x408",
+    "site": "0xfffffe000863d420",
+    "target": "0xfffffe000c30ff24",
+    "names": [
+      "__ZN15IORegistryEntry13childFromPathEPKcPK15IORegistryPlanePcPi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6cc3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 130,
+    "offset": "0x410",
+    "site": "0xfffffe000863d428",
+    "target": "0xfffffe000c32ca80",
+    "names": [
+      "__ZN9IOService4initEP15IORegistryEntryPK15IORegistryPlane"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x550c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 131,
+    "offset": "0x418",
+    "site": "0xfffffe000863d430",
+    "target": "0xfffffe000c32c9dc",
+    "names": [
+      "__ZN9IOService16requestTerminateEPS_j"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa19a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 132,
+    "offset": "0x420",
+    "site": "0xfffffe000863d438",
+    "target": "0xfffffe000c32c94c",
+    "names": [
+      "__ZN9IOService13willTerminateEPS_j"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa51b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 133,
+    "offset": "0x428",
+    "site": "0xfffffe000863d440",
+    "target": "0xfffffe000c32c7f0",
+    "names": [
+      "__ZN9IOService12didTerminateEPS_jPb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4577",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 134,
+    "offset": "0x430",
+    "site": "0xfffffe000863d448",
+    "target": "0xfffffe000c357184",
+    "names": [
+      "__ZN9IOService15nextIdleTimeoutEyyj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x573c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 135,
+    "offset": "0x438",
+    "site": "0xfffffe000863d450",
+    "target": "0xfffffe000aca3c60",
+    "names": [
+      "__ZN19IONetworkController18systemWillShutdownEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1a4e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 136,
+    "offset": "0x440",
+    "site": "0xfffffe000863d458",
+    "target": "0xfffffe000c32c658",
+    "names": [
+      "__ZN9IOService22copyClientWithCategoryEPK8OSSymbol"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6c3d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 137,
+    "offset": "0x448",
+    "site": "0xfffffe000863d460",
+    "target": "0xfffffe000c32c384",
+    "names": [
+      "__ZN9IOService15configureReportEP19IOReportChannelListjPvS2_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb049",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 138,
+    "offset": "0x450",
+    "site": "0xfffffe000863d468",
+    "target": "0xfffffe000c32c0ac",
+    "names": [
+      "__ZN9IOService12updateReportEP19IOReportChannelListjPvS2_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc4b2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 139,
+    "offset": "0x458",
+    "site": "0xfffffe000863d470",
+    "target": "0xfffffe000c4965f4",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService0Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa40c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 140,
+    "offset": "0x460",
+    "site": "0xfffffe000863d478",
+    "target": "0xfffffe000c4965d8",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService1Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2275",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 141,
+    "offset": "0x468",
+    "site": "0xfffffe000863d480",
+    "target": "0xfffffe000c4965bc",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService2Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb5ae",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 142,
+    "offset": "0x470",
+    "site": "0xfffffe000863d488",
+    "target": "0xfffffe000c4965a0",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService3Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa7de",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 143,
+    "offset": "0x478",
+    "site": "0xfffffe000863d490",
+    "target": "0xfffffe000c496584",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService4Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xae96",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 144,
+    "offset": "0x480",
+    "site": "0xfffffe000863d498",
+    "target": "0xfffffe000c496568",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService5Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc369",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 145,
+    "offset": "0x488",
+    "site": "0xfffffe000863d4a0",
+    "target": "0xfffffe000c49654c",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService6Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4963",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 146,
+    "offset": "0x490",
+    "site": "0xfffffe000863d4a8",
+    "target": "0xfffffe000c496530",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService7Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa6c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 147,
+    "offset": "0x498",
+    "site": "0xfffffe000863d4b0",
+    "target": "0xfffffe000c496514",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService8Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe6f4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 148,
+    "offset": "0x4a0",
+    "site": "0xfffffe000863d4b8",
+    "target": "0xfffffe000c4964f8",
+    "names": [
+      "__ZN9IOService19_RESERVEDIOService9Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x728e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 149,
+    "offset": "0x4a8",
+    "site": "0xfffffe000863d4c0",
+    "target": "0xfffffe000c4964dc",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService10Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x694f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 150,
+    "offset": "0x4b0",
+    "site": "0xfffffe000863d4c8",
+    "target": "0xfffffe000c4964c0",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService11Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x70de",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 151,
+    "offset": "0x4b8",
+    "site": "0xfffffe000863d4d0",
+    "target": "0xfffffe000c4964a4",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService12Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x14c3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 152,
+    "offset": "0x4c0",
+    "site": "0xfffffe000863d4d8",
+    "target": "0xfffffe000c496488",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService13Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5672",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 153,
+    "offset": "0x4c8",
+    "site": "0xfffffe000863d4e0",
+    "target": "0xfffffe000c49646c",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService14Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb7e1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 154,
+    "offset": "0x4d0",
+    "site": "0xfffffe000863d4e8",
+    "target": "0xfffffe000c496450",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService15Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x227d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 155,
+    "offset": "0x4d8",
+    "site": "0xfffffe000863d4f0",
+    "target": "0xfffffe000c496434",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService16Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xabfe",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 156,
+    "offset": "0x4e0",
+    "site": "0xfffffe000863d4f8",
+    "target": "0xfffffe000c496418",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService17Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6cea",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 157,
+    "offset": "0x4e8",
+    "site": "0xfffffe000863d500",
+    "target": "0xfffffe000c4963fc",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService18Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd052",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 158,
+    "offset": "0x4f0",
+    "site": "0xfffffe000863d508",
+    "target": "0xfffffe000c4963e0",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService19Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7594",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 159,
+    "offset": "0x4f8",
+    "site": "0xfffffe000863d510",
+    "target": "0xfffffe000c4963c4",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService20Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc960",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 160,
+    "offset": "0x500",
+    "site": "0xfffffe000863d518",
+    "target": "0xfffffe000c4963a8",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService21Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbb00",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 161,
+    "offset": "0x508",
+    "site": "0xfffffe000863d520",
+    "target": "0xfffffe000c49638c",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService22Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x84cf",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 162,
+    "offset": "0x510",
+    "site": "0xfffffe000863d528",
+    "target": "0xfffffe000c496370",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService23Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf137",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 163,
+    "offset": "0x518",
+    "site": "0xfffffe000863d530",
+    "target": "0xfffffe000c496354",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService24Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7c4e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 164,
+    "offset": "0x520",
+    "site": "0xfffffe000863d538",
+    "target": "0xfffffe000c496338",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService25Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb8b1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 165,
+    "offset": "0x528",
+    "site": "0xfffffe000863d540",
+    "target": "0xfffffe000c49631c",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService26Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xdfba",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 166,
+    "offset": "0x530",
+    "site": "0xfffffe000863d548",
+    "target": "0xfffffe000c496300",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService27Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x56a1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 167,
+    "offset": "0x538",
+    "site": "0xfffffe000863d550",
+    "target": "0xfffffe000c4962e4",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService28Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa315",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 168,
+    "offset": "0x540",
+    "site": "0xfffffe000863d558",
+    "target": "0xfffffe000c4962c8",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService29Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x851d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 169,
+    "offset": "0x548",
+    "site": "0xfffffe000863d560",
+    "target": "0xfffffe000c4962ac",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService30Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa2f8",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 170,
+    "offset": "0x550",
+    "site": "0xfffffe000863d568",
+    "target": "0xfffffe000c496290",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService31Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xce49",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 171,
+    "offset": "0x558",
+    "site": "0xfffffe000863d570",
+    "target": "0xfffffe000c496274",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService32Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x11d5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 172,
+    "offset": "0x560",
+    "site": "0xfffffe000863d578",
+    "target": "0xfffffe000c496258",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService33Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe617",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 173,
+    "offset": "0x568",
+    "site": "0xfffffe000863d580",
+    "target": "0xfffffe000c49623c",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService34Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9643",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 174,
+    "offset": "0x570",
+    "site": "0xfffffe000863d588",
+    "target": "0xfffffe000c496220",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService35Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x63ae",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 175,
+    "offset": "0x578",
+    "site": "0xfffffe000863d590",
+    "target": "0xfffffe000c496204",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService36Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1096",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 176,
+    "offset": "0x580",
+    "site": "0xfffffe000863d598",
+    "target": "0xfffffe000c4961e8",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService37Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8cf3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 177,
+    "offset": "0x588",
+    "site": "0xfffffe000863d5a0",
+    "target": "0xfffffe000c4961cc",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService38Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x13a6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 178,
+    "offset": "0x590",
+    "site": "0xfffffe000863d5a8",
+    "target": "0xfffffe000c4961b0",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService39Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5fa0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 179,
+    "offset": "0x598",
+    "site": "0xfffffe000863d5b0",
+    "target": "0xfffffe000c496194",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService40Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x42b6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 180,
+    "offset": "0x5a0",
+    "site": "0xfffffe000863d5b8",
+    "target": "0xfffffe000c496178",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService41Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x15d7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 181,
+    "offset": "0x5a8",
+    "site": "0xfffffe000863d5c0",
+    "target": "0xfffffe000c49615c",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService42Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x721d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 182,
+    "offset": "0x5b0",
+    "site": "0xfffffe000863d5c8",
+    "target": "0xfffffe000c496140",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService43Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x51f7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 183,
+    "offset": "0x5b8",
+    "site": "0xfffffe000863d5d0",
+    "target": "0xfffffe000c496124",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService44Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbd5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 184,
+    "offset": "0x5c0",
+    "site": "0xfffffe000863d5d8",
+    "target": "0xfffffe000c496108",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService45Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x18ec",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 185,
+    "offset": "0x5c8",
+    "site": "0xfffffe000863d5e0",
+    "target": "0xfffffe000c4960ec",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService46Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8603",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 186,
+    "offset": "0x5d0",
+    "site": "0xfffffe000863d5e8",
+    "target": "0xfffffe000c4960d0",
+    "names": [
+      "__ZN9IOService20_RESERVEDIOService47Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xcf30",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 187,
+    "offset": "0x5d8",
+    "site": "0xfffffe000863d5f0",
+    "target": "0xfffffe000c32c0a0",
+    "names": [
+      "__ZNK9IOService8getStateEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc90d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 188,
+    "offset": "0x5e0",
+    "site": "0xfffffe000863d5f8",
+    "target": "0xfffffe000c325634",
+    "names": [
+      "__ZN9IOService15registerServiceEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7d59",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 189,
+    "offset": "0x5e8",
+    "site": "0xfffffe000863d600",
+    "target": "0xfffffe000c32562c",
+    "names": [
+      "__ZN9IOService5probeEPS_Pi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4897",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 190,
+    "offset": "0x5f0",
+    "site": "0xfffffe000863d608",
+    "target": "0xfffffe000aca0760",
+    "names": [
+      "__ZN19IONetworkController5startEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3c68",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 191,
+    "offset": "0x5f8",
+    "site": "0xfffffe000863d610",
+    "target": "0xfffffe000aca0bd8",
+    "names": [
+      "__ZN19IONetworkController4stopEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb085",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 192,
+    "offset": "0x600",
+    "site": "0xfffffe000863d618",
+    "target": "0xfffffe000c32538c",
+    "names": [
+      "__ZN9IOService4openEPS_jPv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4529",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 193,
+    "offset": "0x608",
+    "site": "0xfffffe000863d620",
+    "target": "0xfffffe000c325160",
+    "names": [
+      "__ZN9IOService5closeEPS_j"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x639f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 194,
+    "offset": "0x610",
+    "site": "0xfffffe000863d628",
+    "target": "0xfffffe000c3250b8",
+    "names": [
+      "__ZNK9IOService6isOpenEPKS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xccfb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 195,
+    "offset": "0x618",
+    "site": "0xfffffe000863d630",
+    "target": "0xfffffe000aca1488",
+    "names": [
+      "__ZN19IONetworkController10handleOpenEP9IOServicejPv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x55eb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 196,
+    "offset": "0x620",
+    "site": "0xfffffe000863d638",
+    "target": "0xfffffe000aca14e0",
+    "names": [
+      "__ZN19IONetworkController11handleCloseEP9IOServicej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe933",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 197,
+    "offset": "0x628",
+    "site": "0xfffffe000863d640",
+    "target": "0xfffffe000aca1518",
+    "names": [
+      "__ZNK19IONetworkController12handleIsOpenEPK9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xaec3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 198,
+    "offset": "0x630",
+    "site": "0xfffffe000863d648",
+    "target": "0xfffffe000c323f14",
+    "names": [
+      "__ZN9IOService9terminateEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5ec5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 199,
+    "offset": "0x638",
+    "site": "0xfffffe000863d650",
+    "target": "0xfffffe000c3239ac",
+    "names": [
+      "__ZN9IOService8finalizeEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5219",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 200,
+    "offset": "0x640",
+    "site": "0xfffffe000863d658",
+    "target": "0xfffffe000c323474",
+    "names": [
+      "__ZN9IOService18lockForArbitrationEb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc6b2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 201,
+    "offset": "0x648",
+    "site": "0xfffffe000863d660",
+    "target": "0xfffffe000c323228",
+    "names": [
+      "__ZN9IOService20unlockForArbitrationEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8a43",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 202,
+    "offset": "0x650",
+    "site": "0xfffffe000863d668",
+    "target": "0xfffffe000c323180",
+    "names": [
+      "__ZN9IOService15terminateClientEPS_j"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4a20",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 203,
+    "offset": "0x658",
+    "site": "0xfffffe000863d670",
+    "target": "0xfffffe000c323170",
+    "names": [
+      "__ZN9IOService12getBusyStateEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd9f2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 204,
+    "offset": "0x660",
+    "site": "0xfffffe000863d678",
+    "target": "0xfffffe000c3230ec",
+    "names": [
+      "__ZN9IOService10adjustBusyEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x981a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 205,
+    "offset": "0x668",
+    "site": "0xfffffe000863d680",
+    "target": "0xfffffe000c3230b8",
+    "names": [
+      "__ZN9IOService18matchPropertyTableEP12OSDictionaryPi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa27f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 206,
+    "offset": "0x670",
+    "site": "0xfffffe000863d688",
+    "target": "0xfffffe000c3230ac",
+    "names": [
+      "__ZN9IOService18matchPropertyTableEP12OSDictionary"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc4f9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 207,
+    "offset": "0x678",
+    "site": "0xfffffe000863d690",
+    "target": "0xfffffe000c323024",
+    "names": [
+      "__ZN9IOService13matchLocationEPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6b87",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 208,
+    "offset": "0x680",
+    "site": "0xfffffe000863d698",
+    "target": "0xfffffe000c322d8c",
+    "names": [
+      "__ZN9IOService17addNeededResourceEPKc"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x60a1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 209,
+    "offset": "0x688",
+    "site": "0xfffffe000863d6a0",
+    "target": "0xfffffe000c322ca0",
+    "names": [
+      "__ZN9IOService15comparePropertyEP12OSDictionaryPKc"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7e78",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 210,
+    "offset": "0x690",
+    "site": "0xfffffe000863d6a8",
+    "target": "0xfffffe000c322bb4",
+    "names": [
+      "__ZN9IOService15comparePropertyEP12OSDictionaryPK8OSString"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x36aa",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 211,
+    "offset": "0x698",
+    "site": "0xfffffe000863d6b0",
+    "target": "0xfffffe000c322a24",
+    "names": [
+      "__ZN9IOService17comparePropertiesEP12OSDictionaryP12OSCollection"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x86ef",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 212,
+    "offset": "0x6a0",
+    "site": "0xfffffe000863d6b8",
+    "target": "0xfffffe000c322538",
+    "names": [
+      "__ZN9IOService6attachEPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9be9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 213,
+    "offset": "0x6a8",
+    "site": "0xfffffe000863d6c0",
+    "target": "0xfffffe000c31c2e4",
+    "names": [
+      "__ZN9IOService6detachEPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7318",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 214,
+    "offset": "0x6b0",
+    "site": "0xfffffe000863d6c8",
+    "target": "0xfffffe000c31c260",
+    "names": [
+      "__ZNK9IOService11getProviderEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x93b7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 215,
+    "offset": "0x6b8",
+    "site": "0xfffffe000863d6d0",
+    "target": "0xfffffe000c31c1ec",
+    "names": [
+      "__ZNK9IOService11getWorkLoopEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x638e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 216,
+    "offset": "0x6c0",
+    "site": "0xfffffe000863d6d8",
+    "target": "0xfffffe000c31c1b0",
+    "names": [
+      "__ZNK9IOService19getProviderIteratorEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x61a6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 217,
+    "offset": "0x6c8",
+    "site": "0xfffffe000863d6e0",
+    "target": "0xfffffe000c31c058",
+    "names": [
+      "__ZNK9IOService23getOpenProviderIteratorEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9175",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 218,
+    "offset": "0x6d0",
+    "site": "0xfffffe000863d6e8",
+    "target": "0xfffffe000c31c01c",
+    "names": [
+      "__ZNK9IOService9getClientEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x136b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 219,
+    "offset": "0x6d8",
+    "site": "0xfffffe000863d6f0",
+    "target": "0xfffffe000c31bfe0",
+    "names": [
+      "__ZNK9IOService17getClientIteratorEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xdb58",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 220,
+    "offset": "0x6e0",
+    "site": "0xfffffe000863d6f8",
+    "target": "0xfffffe000c31bb1c",
+    "names": [
+      "__ZNK9IOService21getOpenClientIteratorEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4a31",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 221,
+    "offset": "0x6e8",
+    "site": "0xfffffe000863d700",
+    "target": "0xfffffe000c31b4e0",
+    "names": [
+      "__ZN9IOService20callPlatformFunctionEPK8OSSymbolbPvS3_S3_S3_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x988",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 222,
+    "offset": "0x6f0",
+    "site": "0xfffffe000863d708",
+    "target": "0xfffffe000c31b410",
+    "names": [
+      "__ZN9IOService20callPlatformFunctionEPKcbPvS2_S2_S2_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5393",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 223,
+    "offset": "0x6f8",
+    "site": "0xfffffe000863d710",
+    "target": "0xfffffe000c31b404",
+    "names": [
+      "__ZN9IOService12getResourcesEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xabe0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 224,
+    "offset": "0x700",
+    "site": "0xfffffe000863d718",
+    "target": "0xfffffe000c31b33c",
+    "names": [
+      "__ZN9IOService20getDeviceMemoryCountEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xad9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 225,
+    "offset": "0x708",
+    "site": "0xfffffe000863d720",
+    "target": "0xfffffe000c31b260",
+    "names": [
+      "__ZN9IOService24getDeviceMemoryWithIndexEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6c99",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 226,
+    "offset": "0x710",
+    "site": "0xfffffe000863d728",
+    "target": "0xfffffe000c31b1d8",
+    "names": [
+      "__ZN9IOService24mapDeviceMemoryWithIndexEjj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd52d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 227,
+    "offset": "0x718",
+    "site": "0xfffffe000863d730",
+    "target": "0xfffffe000c31b14c",
+    "names": [
+      "__ZN9IOService15getDeviceMemoryEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe213",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 228,
+    "offset": "0x720",
+    "site": "0xfffffe000863d738",
+    "target": "0xfffffe000c31b10c",
+    "names": [
+      "__ZN9IOService15setDeviceMemoryEP7OSArray"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x308f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 229,
+    "offset": "0x728",
+    "site": "0xfffffe000863d740",
+    "target": "0xfffffe000c31afe8",
+    "names": [
+      "__ZN9IOService17registerInterruptEiP8OSObjectPFvS1_PvPS_iES2_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd78d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 230,
+    "offset": "0x730",
+    "site": "0xfffffe000863d748",
+    "target": "0xfffffe000c31aef8",
+    "names": [
+      "__ZN9IOService19unregisterInterruptEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3a1d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 231,
+    "offset": "0x738",
+    "site": "0xfffffe000863d750",
+    "target": "0xfffffe000c31adf0",
+    "names": [
+      "__ZN9IOService16getInterruptTypeEiPi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa390",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 232,
+    "offset": "0x740",
+    "site": "0xfffffe000863d758",
+    "target": "0xfffffe000c31ad30",
+    "names": [
+      "__ZN9IOService15enableInterruptEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x240b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 233,
+    "offset": "0x748",
+    "site": "0xfffffe000863d760",
+    "target": "0xfffffe000c31ac70",
+    "names": [
+      "__ZN9IOService16disableInterruptEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1b89",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 234,
+    "offset": "0x750",
+    "site": "0xfffffe000863d768",
+    "target": "0xfffffe000c31a88c",
+    "names": [
+      "__ZN9IOService14causeInterruptEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8d3c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 235,
+    "offset": "0x758",
+    "site": "0xfffffe000863d770",
+    "target": "0xfffffe000c31a87c",
+    "names": [
+      "__ZN9IOService12requestProbeEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2652",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 236,
+    "offset": "0x760",
+    "site": "0xfffffe000863d778",
+    "target": "0xfffffe000aca3d98",
+    "names": [
+      "__ZN19IONetworkController7messageEjP9IOServicePv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7f14",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 237,
+    "offset": "0x768",
+    "site": "0xfffffe000863d780",
+    "target": "0xfffffe000c31a4b0",
+    "names": [
+      "__ZN9IOService13messageClientEjP8OSObjectPvm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x759",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 238,
+    "offset": "0x770",
+    "site": "0xfffffe000863d788",
+    "target": "0xfffffe000c31a3d4",
+    "names": [
+      "__ZN9IOService14messageClientsEjPvm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x63c4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 239,
+    "offset": "0x778",
+    "site": "0xfffffe000863d790",
+    "target": "0xfffffe000c319ac0",
+    "names": [
+      "__ZN9IOService16registerInterestEPK8OSSymbolPFiPvS3_jPS_S3_mES3_S3_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x800f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 240,
+    "offset": "0x780",
+    "site": "0xfffffe000863d798",
+    "target": "0xfffffe000c319a84",
+    "names": [
+      "__ZN9IOService16applyToProvidersEPFvPS_PvES1_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9cc2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 241,
+    "offset": "0x788",
+    "site": "0xfffffe000863d7a0",
+    "target": "0xfffffe000c319a48",
+    "names": [
+      "__ZN9IOService14applyToClientsEPFvPS_PvES1_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2ac",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 242,
+    "offset": "0x790",
+    "site": "0xfffffe000863d7a8",
+    "target": "0xfffffe000c319624",
+    "names": [
+      "__ZN9IOService17applyToInterestedEPK8OSSymbolPFvP8OSObjectPvES5_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x785f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 243,
+    "offset": "0x798",
+    "site": "0xfffffe000863d7b0",
+    "target": "0xfffffe000c319614",
+    "names": [
+      "__ZN9IOService23acknowledgeNotificationEPvj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xcc6b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 244,
+    "offset": "0x7a0",
+    "site": "0xfffffe000863d7b8",
+    "target": "0xfffffe000c319288",
+    "names": [
+      "__ZN9IOService13newUserClientEP4taskPvjP12OSDictionaryPP12IOUserClient"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x82cd",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 245,
+    "offset": "0x7a8",
+    "site": "0xfffffe000863d7c0",
+    "target": "0xfffffe000c319278",
+    "names": [
+      "__ZN9IOService13newUserClientEP4taskPvjPP12IOUserClient"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x808e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 246,
+    "offset": "0x7b0",
+    "site": "0xfffffe000863d7c8",
+    "target": "0xfffffe000c3191f8",
+    "names": [
+      "__ZN9IOService16stringFromReturnEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x37ce",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 247,
+    "offset": "0x7b8",
+    "site": "0xfffffe000863d7d0",
+    "target": "0xfffffe000c319004",
+    "names": [
+      "__ZN9IOService15errnoFromReturnEi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa4c7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 248,
+    "offset": "0x7c0",
+    "site": "0xfffffe000863d7d8",
+    "target": "0xfffffe000c33f864",
+    "names": [
+      "__ZN9IOService6PMinitEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe8de",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 249,
+    "offset": "0x7c8",
+    "site": "0xfffffe000863d7e0",
+    "target": "0xfffffe000c353e94",
+    "names": [
+      "__ZN9IOService6PMstopEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa343",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 250,
+    "offset": "0x7d0",
+    "site": "0xfffffe000863d7e8",
+    "target": "0xfffffe000c353e50",
+    "names": [
+      "__ZN9IOService10joinPMtreeEPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4bc0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 251,
+    "offset": "0x7d8",
+    "site": "0xfffffe000863d7f0",
+    "target": "0xfffffe000c355204",
+    "names": [
+      "__ZN9IOService19registerPowerDriverEPS_P14IOPMPowerStatem"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf8a6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 252,
+    "offset": "0x7e0",
+    "site": "0xfffffe000863d7f8",
+    "target": "0xfffffe000c355f84",
+    "names": [
+      "__ZN9IOService23requestPowerDomainStateEmP17IOPowerConnectionm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xac7f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 253,
+    "offset": "0x7e8",
+    "site": "0xfffffe000863d800",
+    "target": "0xfffffe000c356f34",
+    "names": [
+      "__ZN9IOService14activityTickleEmm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7974",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 254,
+    "offset": "0x7f0",
+    "site": "0xfffffe000863d808",
+    "target": "0xfffffe000aca3d0c",
+    "names": [
+      "__ZN19IONetworkController17setAggressivenessEmm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xea1b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 255,
+    "offset": "0x7f8",
+    "site": "0xfffffe000863d810",
+    "target": "0xfffffe000c3571f4",
+    "names": [
+      "__ZN9IOService17getAggressivenessEmPm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4b35",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 256,
+    "offset": "0x800",
+    "site": "0xfffffe000863d818",
+    "target": "0xfffffe000c3542d4",
+    "names": [
+      "__ZN9IOService13addPowerChildEPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9eb4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 257,
+    "offset": "0x808",
+    "site": "0xfffffe000863d820",
+    "target": "0xfffffe000c354fb4",
+    "names": [
+      "__ZN9IOService16removePowerChildEP17IOPowerConnection"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x595a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 258,
+    "offset": "0x810",
+    "site": "0xfffffe000863d828",
+    "target": "0xfffffe000c356fa0",
+    "names": [
+      "__ZN9IOService18setIdleTimerPeriodEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5b2b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 259,
+    "offset": "0x818",
+    "site": "0xfffffe000863d830",
+    "target": "0xfffffe000c358764",
+    "names": [
+      "__ZN9IOService13setPowerStateEmPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x699e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 260,
+    "offset": "0x820",
+    "site": "0xfffffe000863d838",
+    "target": "0xfffffe000c358770",
+    "names": [
+      "__ZN9IOService27maxCapabilityForDomainStateEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2b52",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 261,
+    "offset": "0x828",
+    "site": "0xfffffe000863d840",
+    "target": "0xfffffe000c3587f0",
+    "names": [
+      "__ZN9IOService31initialPowerStateForDomainStateEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf40e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 262,
+    "offset": "0x830",
+    "site": "0xfffffe000863d848",
+    "target": "0xfffffe000c35887c",
+    "names": [
+      "__ZN9IOService24powerStateForDomainStateEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xddb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 263,
+    "offset": "0x838",
+    "site": "0xfffffe000863d850",
+    "target": "0xfffffe000c3588fc",
+    "names": [
+      "__ZN9IOService22powerStateWillChangeToEmmPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf88",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 264,
+    "offset": "0x840",
+    "site": "0xfffffe000863d858",
+    "target": "0xfffffe000c358908",
+    "names": [
+      "__ZN9IOService21powerStateDidChangeToEmmPS_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8700",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 265,
+    "offset": "0x848",
+    "site": "0xfffffe000863d860",
+    "target": "0xfffffe000c357300",
+    "names": [
+      "__ZN9IOService13askChangeDownEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x36c3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 266,
+    "offset": "0x850",
+    "site": "0xfffffe000863d868",
+    "target": "0xfffffe000c357310",
+    "names": [
+      "__ZN9IOService14tellChangeDownEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x58e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 267,
+    "offset": "0x858",
+    "site": "0xfffffe000863d870",
+    "target": "0xfffffe000c357320",
+    "names": [
+      "__ZN9IOService16tellNoChangeDownEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf16e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 268,
+    "offset": "0x860",
+    "site": "0xfffffe000863d878",
+    "target": "0xfffffe000c357a20",
+    "names": [
+      "__ZN9IOService12tellChangeUpEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3a71",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 269,
+    "offset": "0x868",
+    "site": "0xfffffe000863d880",
+    "target": "0xfffffe000c357a30",
+    "names": [
+      "__ZN9IOService16allowPowerChangeEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xda1e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 270,
+    "offset": "0x870",
+    "site": "0xfffffe000863d888",
+    "target": "0xfffffe000c357ac4",
+    "names": [
+      "__ZN9IOService17cancelPowerChangeEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x10b6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 271,
+    "offset": "0x878",
+    "site": "0xfffffe000863d890",
+    "target": "0xfffffe000c358914",
+    "names": [
+      "__ZN9IOService15powerChangeDoneEm"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8654",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 272,
+    "offset": "0x880",
+    "site": "0xfffffe000863d898",
+    "target": "0xfffffe000aca3a1c",
+    "names": [
+      "__ZN19IONetworkController14executeCommandEP8OSObjectPFiPvS2_S2_S2_S2_ES2_S2_S2_S2_S2_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2127",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 273,
+    "offset": "0x888",
+    "site": "0xfffffe000863d8a0",
+    "target": "0xfffffe000aca2044",
+    "names": [
+      "__ZN19IONetworkController12outputPacketEP6__mbufPv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9848",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 274,
+    "offset": "0x890",
+    "site": "0xfffffe000863d8a8",
+    "target": "0xfffffe000aca2090",
+    "names": [
+      "__ZNK19IONetworkController11getFeaturesEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe6e8",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 275,
+    "offset": "0x898",
+    "site": "0xfffffe000863d8b0",
+    "target": "0xfffffe000aca209c",
+    "names": [
+      "__ZNK19IONetworkController15newVendorStringEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xea52",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 276,
+    "offset": "0x8a0",
+    "site": "0xfffffe000863d8b8",
+    "target": "0xfffffe000aca20a8",
+    "names": [
+      "__ZNK19IONetworkController14newModelStringEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x39f4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 277,
+    "offset": "0x8a8",
+    "site": "0xfffffe000863d8c0",
+    "target": "0xfffffe000aca20b4",
+    "names": [
+      "__ZNK19IONetworkController17newRevisionStringEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1208",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 278,
+    "offset": "0x8b0",
+    "site": "0xfffffe000863d8c8",
+    "target": "0xfffffe000aca34ec",
+    "names": [
+      "__ZNK19IONetworkController17getSelectedMediumEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x81cd",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 279,
+    "offset": "0x8b8",
+    "site": "0xfffffe000863d8d0",
+    "target": "0xfffffe000aca3184",
+    "names": [
+      "__ZNK19IONetworkController19getMediumDictionaryEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 280,
+    "offset": "0x8c0",
+    "site": "0xfffffe000863d8d8",
+    "target": "0xfffffe000aca31c0",
+    "names": [
+      "__ZNK19IONetworkController20copyMediumDictionaryEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3f07",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 281,
+    "offset": "0x8c8",
+    "site": "0xfffffe000863d8e0",
+    "target": "0xfffffe000aca0c7c",
+    "names": [
+      "__ZNK19IONetworkController16getOutputHandlerEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9160",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 282,
+    "offset": "0x8d0",
+    "site": "0xfffffe000863d8e8",
+    "target": "0xfffffe000aca3b40",
+    "names": [
+      "__ZN19IONetworkController8doEnableEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4fb2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 283,
+    "offset": "0x8d8",
+    "site": "0xfffffe000863d8f0",
+    "target": "0xfffffe000aca3b9c",
+    "names": [
+      "__ZN19IONetworkController9doDisableEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xdb8",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 284,
+    "offset": "0x8e0",
+    "site": "0xfffffe000863d8f8",
+    "target": "0xfffffe000aca0c70",
+    "names": [
+      "__ZNK19IONetworkController14getCommandGateEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x93a0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 285,
+    "offset": "0x8e8",
+    "site": "0xfffffe000863d900",
+    "target": "0xfffffe000ac96638",
+    "names": [
+      "__ZN20IOEthernetController18getHardwareAddressEPvPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa47e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 286,
+    "offset": "0x8f0",
+    "site": "0xfffffe000863d908",
+    "target": "0xfffffe000ac9669c",
+    "names": [
+      "__ZN20IOEthernetController18setHardwareAddressEPKvj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf37f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 287,
+    "offset": "0x8f8",
+    "site": "0xfffffe000863d910",
+    "target": "0xfffffe000aca1774",
+    "names": [
+      "__ZN19IONetworkController6enableEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe603",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 288,
+    "offset": "0x900",
+    "site": "0xfffffe000863d918",
+    "target": "0xfffffe000aca18c0",
+    "names": [
+      "__ZN19IONetworkController7disableEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x719f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 289,
+    "offset": "0x908",
+    "site": "0xfffffe000863d920",
+    "target": "0xfffffe000aca2034",
+    "names": [
+      "__ZN19IONetworkController16setMaxPacketSizeEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x61e8",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 290,
+    "offset": "0x910",
+    "site": "0xfffffe000863d928",
+    "target": "0xfffffe000ac966e8",
+    "names": [
+      "__ZNK20IOEthernetController16getMaxPacketSizeEPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x42b7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 291,
+    "offset": "0x918",
+    "site": "0xfffffe000863d930",
+    "target": "0xfffffe000ac966fc",
+    "names": [
+      "__ZNK20IOEthernetController16getMinPacketSizeEPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x318a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 292,
+    "offset": "0x920",
+    "site": "0xfffffe000863d938",
+    "target": "0xfffffe000aca3260",
+    "names": [
+      "__ZN19IONetworkController12selectMediumEPK15IONetworkMedium"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x99ae",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 293,
+    "offset": "0x928",
+    "site": "0xfffffe000863d940",
+    "target": "0xfffffe000aca3270",
+    "names": [
+      "__ZN19IONetworkController20selectMediumWithNameEPK8OSSymbol"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd28c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 294,
+    "offset": "0x930",
+    "site": "0xfffffe000863d948",
+    "target": "0xfffffe000ac963c4",
+    "names": [
+      "__ZNK20IOEthernetController16getPacketFiltersEPK8OSSymbolPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xed85",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 295,
+    "offset": "0x938",
+    "site": "0xfffffe000863d950",
+    "target": "0xfffffe000ac96430",
+    "names": [
+      "__ZN20IOEthernetController18enablePacketFilterEPK8OSSymboljjj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5d6c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 296,
+    "offset": "0x940",
+    "site": "0xfffffe000863d958",
+    "target": "0xfffffe000ac96534",
+    "names": [
+      "__ZN20IOEthernetController19disablePacketFilterEPK8OSSymboljjj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfb96",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 297,
+    "offset": "0x948",
+    "site": "0xfffffe000863d960",
+    "target": "0xfffffe000aca22dc",
+    "names": [
+      "__ZNK19IONetworkController14getOutputQueueEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb344",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 298,
+    "offset": "0x950",
+    "site": "0xfffffe000863d968",
+    "target": "0xfffffe000aca22e8",
+    "names": [
+      "__ZNK19IONetworkController26getPacketBufferConstraintsEP25IOPacketBufferConstraints"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x891b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 299,
+    "offset": "0x958",
+    "site": "0xfffffe000863d970",
+    "target": "0xfffffe000aca230c",
+    "names": [
+      "__ZN19IONetworkController14allocatePacketEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4a7d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 300,
+    "offset": "0x960",
+    "site": "0xfffffe000863d978",
+    "target": "0xfffffe000aca256c",
+    "names": [
+      "__ZN19IONetworkController10copyPacketEP6__mbufj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7f58",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 301,
+    "offset": "0x968",
+    "site": "0xfffffe000863d980",
+    "target": "0xfffffe000aca24f8",
+    "names": [
+      "__ZN19IONetworkController13replacePacketEPP6__mbufj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xccd4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 302,
+    "offset": "0x970",
+    "site": "0xfffffe000863d988",
+    "target": "0xfffffe000aca2760",
+    "names": [
+      "__ZN19IONetworkController19replaceOrCopyPacketEPP6__mbufjPb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa1a9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 303,
+    "offset": "0x978",
+    "site": "0xfffffe000863d990",
+    "target": "0xfffffe000aca2464",
+    "names": [
+      "__ZN19IONetworkController10freePacketEP6__mbufj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa2d8",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 304,
+    "offset": "0x980",
+    "site": "0xfffffe000863d998",
+    "target": "0xfffffe000aca24c8",
+    "names": [
+      "__ZN19IONetworkController18releaseFreePacketsEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe712",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 305,
+    "offset": "0x988",
+    "site": "0xfffffe000863d9a0",
+    "target": "0xfffffe000aca2868",
+    "names": [
+      "__ZN19IONetworkController18getChecksumSupportEPjjb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd1ff",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 306,
+    "offset": "0x990",
+    "site": "0xfffffe000863d9a8",
+    "target": "0xfffffe000aca2908",
+    "names": [
+      "__ZN19IONetworkController17setChecksumResultEP6__mbufjjjjj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1392",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 307,
+    "offset": "0x998",
+    "site": "0xfffffe000863d9b0",
+    "target": "0xfffffe000aca2878",
+    "names": [
+      "__ZN19IONetworkController17getChecksumDemandEP6__mbufjPjPvS3_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x13a4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 308,
+    "offset": "0x9a0",
+    "site": "0xfffffe000863d9b8",
+    "target": "0xfffffe000aca3648",
+    "names": [
+      "__ZN19IONetworkController23publishMediumDictionaryEPK12OSDictionary"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbe65",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 309,
+    "offset": "0x9a8",
+    "site": "0xfffffe000863d9c0",
+    "target": "0xfffffe000aca3424",
+    "names": [
+      "__ZN19IONetworkController17setSelectedMediumEPK15IONetworkMedium"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x70a1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 310,
+    "offset": "0x9b0",
+    "site": "0xfffffe000863d9c8",
+    "target": "0xfffffe000aca2ea8",
+    "names": [
+      "__ZN19IONetworkController13setLinkStatusEjPK15IONetworkMediumyP6OSData"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6eee",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 311,
+    "offset": "0x9b8",
+    "site": "0xfffffe000863d9d0",
+    "target": "0xfffffe000aca0c54",
+    "names": [
+      "__ZN19IONetworkController23registerWithPolicyMakerEP9IOService"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xfc20",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 312,
+    "offset": "0x9c0",
+    "site": "0xfffffe000863d9d8",
+    "target": "0xfffffe000aca0c64",
+    "names": [
+      "__ZN19IONetworkController14createWorkLoopEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa0b5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 313,
+    "offset": "0x9c8",
+    "site": "0xfffffe000863d9e0",
+    "target": "0xfffffe000aca13b8",
+    "names": [
+      "__ZN19IONetworkController7prepareEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xeb9a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 314,
+    "offset": "0x9d0",
+    "site": "0xfffffe000863d9e8",
+    "target": "0xfffffe000ac95fc0",
+    "names": [
+      "__ZN20IOEthernetController17publishPropertiesEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xdc0e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 315,
+    "offset": "0x9d8",
+    "site": "0xfffffe000863d9f0",
+    "target": "0xfffffe000aca20c0",
+    "names": [
+      "__ZNK19IONetworkController16getCommandClientEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc82c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 316,
+    "offset": "0x9e0",
+    "site": "0xfffffe000863d9f8",
+    "target": "0xfffffe000aca1a0c",
+    "names": [
+      "__ZN19IONetworkController6enableEP18IONetworkInterface"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6f6f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 317,
+    "offset": "0x9e8",
+    "site": "0xfffffe000863da00",
+    "target": "0xfffffe000aca1a4c",
+    "names": [
+      "__ZN19IONetworkController7disableEP18IONetworkInterface"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1804",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 318,
+    "offset": "0x9f0",
+    "site": "0xfffffe000863da08",
+    "target": "0xfffffe000aca0cd0",
+    "names": [
+      "__ZN19IONetworkController15attachInterfaceEPP18IONetworkInterfaceb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5f28",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 319,
+    "offset": "0x9f8",
+    "site": "0xfffffe000863da10",
+    "target": "0xfffffe000aca120c",
+    "names": [
+      "__ZN19IONetworkController15detachInterfaceEP18IONetworkInterfaceb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xac19",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 320,
+    "offset": "0xa00",
+    "site": "0xfffffe000863da18",
+    "target": "0xfffffe000ac96334",
+    "names": [
+      "__ZN20IOEthernetController15createInterfaceEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x86d4",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 321,
+    "offset": "0xa08",
+    "site": "0xfffffe000863da20",
+    "target": "0xfffffe000aca211c",
+    "names": [
+      "__ZN19IONetworkController18configureInterfaceEP18IONetworkInterface"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb032",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 322,
+    "offset": "0xa10",
+    "site": "0xfffffe000863da28",
+    "target": "0xfffffe000aca22d0",
+    "names": [
+      "__ZN19IONetworkController17createOutputQueueEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa6b6",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 323,
+    "offset": "0xa18",
+    "site": "0xfffffe000863da30",
+    "target": "0xfffffe000aca2d44",
+    "names": [
+      "__ZN19IONetworkController6enableEP16IOKernelDebugger"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8741",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 324,
+    "offset": "0xa20",
+    "site": "0xfffffe000863da38",
+    "target": "0xfffffe000aca2d50",
+    "names": [
+      "__ZN19IONetworkController7disableEP16IOKernelDebugger"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x479b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 325,
+    "offset": "0xa28",
+    "site": "0xfffffe000863da40",
+    "target": "0xfffffe000aca29ac",
+    "names": [
+      "__ZN19IONetworkController20attachDebuggerClientEPP16IOKernelDebugger"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc6ed",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 326,
+    "offset": "0xa30",
+    "site": "0xfffffe000863da48",
+    "target": "0xfffffe000aca2cb8",
+    "names": [
+      "__ZN19IONetworkController20detachDebuggerClientEP16IOKernelDebugger"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8921",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 327,
+    "offset": "0xa38",
+    "site": "0xfffffe000863da50",
+    "target": "0xfffffe000aca2de8",
+    "names": [
+      "__ZN19IONetworkController13receivePacketEPvPjj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9f85",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 328,
+    "offset": "0xa40",
+    "site": "0xfffffe000863da58",
+    "target": "0xfffffe000aca2e20",
+    "names": [
+      "__ZN19IONetworkController10sendPacketEPvj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x77d5",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 329,
+    "offset": "0xa48",
+    "site": "0xfffffe000863da60",
+    "target": "0xfffffe000aca2e58",
+    "names": [
+      "__ZN19IONetworkController21getDebuggerLinkStatusEv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd49e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 330,
+    "offset": "0xa50",
+    "site": "0xfffffe000863da68",
+    "target": "0xfffffe000aca2e9c",
+    "names": [
+      "__ZN19IONetworkController15setDebuggerModeEb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x79db",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 331,
+    "offset": "0xa58",
+    "site": "0xfffffe000863da70",
+    "target": "0xfffffe000aca3e20",
+    "names": [
+      "__ZN19IONetworkController11outputStartEP18IONetworkInterfacej"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf30f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 332,
+    "offset": "0xa60",
+    "site": "0xfffffe000863da78",
+    "target": "0xfffffe000aca3e30",
+    "names": [
+      "__ZN19IONetworkController27setInputPacketPollingEnableEP18IONetworkInterfaceb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xee07",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 333,
+    "offset": "0xa68",
+    "site": "0xfffffe000863da80",
+    "target": "0xfffffe000aca3e40",
+    "names": [
+      "__ZN19IONetworkController16pollInputPacketsEP18IONetworkInterfacejP11IOMbufQueuePv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xaad9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 334,
+    "offset": "0xa70",
+    "site": "0xfffffe000863da88",
+    "target": "0xfffffe000aca3f24",
+    "names": [
+      "__ZN19IONetworkController28networkInterfaceNotificationEP18IONetworkInterfacejPv"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf18f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 335,
+    "offset": "0xa78",
+    "site": "0xfffffe000863da90",
+    "target": "0xfffffe000aca2450",
+    "names": [
+      "__ZN19IONetworkController20allocatePacketNoWaitEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe5c9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 336,
+    "offset": "0xa80",
+    "site": "0xfffffe000863da98",
+    "target": "0xfffffe000aca3fc8",
+    "names": [
+      "__ZN19IONetworkController18setHardwareAssistsEjj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe3a7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 337,
+    "offset": "0xa88",
+    "site": "0xfffffe000863daa0",
+    "target": "0xfffffe000ac9ffa0",
+    "names": [
+      "__ZN19IONetworkController29_RESERVEDIONetworkController8Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4ea0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 338,
+    "offset": "0xa90",
+    "site": "0xfffffe000863daa8",
+    "target": "0xfffffe000ac9ffb4",
+    "names": [
+      "__ZN19IONetworkController29_RESERVEDIONetworkController9Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb89f",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 339,
+    "offset": "0xa98",
+    "site": "0xfffffe000863dab0",
+    "target": "0xfffffe000ac9ffc8",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController10Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe677",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 340,
+    "offset": "0xaa0",
+    "site": "0xfffffe000863dab8",
+    "target": "0xfffffe000ac9ffdc",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController11Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8a15",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 341,
+    "offset": "0xaa8",
+    "site": "0xfffffe000863dac0",
+    "target": "0xfffffe000ac9fff0",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController12Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf472",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 342,
+    "offset": "0xab0",
+    "site": "0xfffffe000863dac8",
+    "target": "0xfffffe000aca0004",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController13Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x532b",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 343,
+    "offset": "0xab8",
+    "site": "0xfffffe000863dad0",
+    "target": "0xfffffe000aca0018",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController14Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4d2a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 344,
+    "offset": "0xac0",
+    "site": "0xfffffe000863dad8",
+    "target": "0xfffffe000aca002c",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController15Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4e89",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 345,
+    "offset": "0xac8",
+    "site": "0xfffffe000863dae0",
+    "target": "0xfffffe000aca0040",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController16Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xac6a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 346,
+    "offset": "0xad0",
+    "site": "0xfffffe000863dae8",
+    "target": "0xfffffe000aca0054",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController17Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd005",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 347,
+    "offset": "0xad8",
+    "site": "0xfffffe000863daf0",
+    "target": "0xfffffe000aca0068",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController18Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1773",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 348,
+    "offset": "0xae0",
+    "site": "0xfffffe000863daf8",
+    "target": "0xfffffe000aca007c",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController19Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe58a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 349,
+    "offset": "0xae8",
+    "site": "0xfffffe000863db00",
+    "target": "0xfffffe000aca0090",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController20Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa0e3",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 350,
+    "offset": "0xaf0",
+    "site": "0xfffffe000863db08",
+    "target": "0xfffffe000aca00a4",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController21Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x88fa",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 351,
+    "offset": "0xaf8",
+    "site": "0xfffffe000863db10",
+    "target": "0xfffffe000aca00b8",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController22Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3029",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 352,
+    "offset": "0xb00",
+    "site": "0xfffffe000863db18",
+    "target": "0xfffffe000aca00cc",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController23Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9092",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 353,
+    "offset": "0xb08",
+    "site": "0xfffffe000863db20",
+    "target": "0xfffffe000aca00e0",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController24Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x4b61",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 354,
+    "offset": "0xb10",
+    "site": "0xfffffe000863db28",
+    "target": "0xfffffe000aca00f4",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController25Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x80c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 355,
+    "offset": "0xb18",
+    "site": "0xfffffe000863db30",
+    "target": "0xfffffe000aca0108",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController26Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x613a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 356,
+    "offset": "0xb20",
+    "site": "0xfffffe000863db38",
+    "target": "0xfffffe000aca011c",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController27Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x942d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 357,
+    "offset": "0xb28",
+    "site": "0xfffffe000863db40",
+    "target": "0xfffffe000aca0130",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController28Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9a05",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 358,
+    "offset": "0xb30",
+    "site": "0xfffffe000863db48",
+    "target": "0xfffffe000aca0144",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController29Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x65ee",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 359,
+    "offset": "0xb38",
+    "site": "0xfffffe000863db50",
+    "target": "0xfffffe000aca0158",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController30Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe19c",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 360,
+    "offset": "0xb40",
+    "site": "0xfffffe000863db58",
+    "target": "0xfffffe000aca016c",
+    "names": [
+      "__ZN19IONetworkController30_RESERVEDIONetworkController31Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbf06",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 361,
+    "offset": "0xb48",
+    "site": "0xfffffe000863db60",
+    "target": "0xfffffe000ac9641c",
+    "names": [
+      "__ZNK20IOEthernetController16getPacketFiltersEPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x550a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 362,
+    "offset": "0xb50",
+    "site": "0xfffffe000863db68",
+    "target": "0xfffffe000c494f84",
+    "names": [
+      "___cxa_pure_virtual"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe6df",
+    "address_diversity": 1,
+    "pure": true
+  },
+  {
+    "slot": 363,
+    "offset": "0xb58",
+    "site": "0xfffffe000863db70",
+    "target": "0xfffffe000ac962e4",
+    "names": [
+      "__ZN20IOEthernetController18setHardwareAddressEPK17IOEthernetAddress"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa34d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 364,
+    "offset": "0xb60",
+    "site": "0xfffffe000863db78",
+    "target": "0xfffffe000ac962f4",
+    "names": [
+      "__ZN20IOEthernetController16setMulticastModeEb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc8ed",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 365,
+    "offset": "0xb68",
+    "site": "0xfffffe000863db80",
+    "target": "0xfffffe000ac96324",
+    "names": [
+      "__ZN20IOEthernetController16setMulticastListEP17IOEthernetAddressj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc02e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 366,
+    "offset": "0xb70",
+    "site": "0xfffffe000863db88",
+    "target": "0xfffffe000ac96304",
+    "names": [
+      "__ZN20IOEthernetController18setPromiscuousModeEb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x7a53",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 367,
+    "offset": "0xb78",
+    "site": "0xfffffe000863db90",
+    "target": "0xfffffe000ac96314",
+    "names": [
+      "__ZN20IOEthernetController20setWakeOnMagicPacketEb"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xf83e",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 368,
+    "offset": "0xb80",
+    "site": "0xfffffe000863db98",
+    "target": "0xfffffe000ac96710",
+    "names": [
+      "__ZN20IOEthernetController16getVlanTagDemandEP6__mbufPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xed31",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 369,
+    "offset": "0xb88",
+    "site": "0xfffffe000863dba0",
+    "target": "0xfffffe000ac96764",
+    "names": [
+      "__ZN20IOEthernetController10setVlanTagEP6__mbufj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8073",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 370,
+    "offset": "0xb90",
+    "site": "0xfffffe000863dba8",
+    "target": "0xfffffe000ac96fcc",
+    "names": [
+      "__ZN20IOEthernetController21setAVBControllerStateE28IOEthernetControllerAVBState"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x8fbe",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 371,
+    "offset": "0xb98",
+    "site": "0xfffffe000863dbb0",
+    "target": "0xfffffe000ac97280",
+    "names": [
+      "__ZN20IOEthernetController23transmitRealtimePacketsEjPPNS_19IOEthernetAVBPacketEjbPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9488",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 372,
+    "offset": "0xba0",
+    "site": "0xfffffe000863dbb8",
+    "target": "0xfffffe000ac97298",
+    "names": [
+      "__ZN20IOEthernetController20cleanupTransmitQueueEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6cdb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 373,
+    "offset": "0xba8",
+    "site": "0xfffffe000863dbc0",
+    "target": "0xfffffe000ac97474",
+    "names": [
+      "__ZN20IOEthernetController29setRealtimeReceiveQueueFilterEjPNS_33IOEthernetAVBIngressFilterElementEj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x73db",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 374,
+    "offset": "0xbb0",
+    "site": "0xfffffe000863dbc8",
+    "target": "0xfffffe000ac97484",
+    "names": [
+      "__ZN20IOEthernetController29getRealtimeReceiveQueueFilterEjPNS_33IOEthernetAVBIngressFilterElementEPj"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc193",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 375,
+    "offset": "0xbb8",
+    "site": "0xfffffe000863dbd0",
+    "target": "0xfffffe000ac97494",
+    "names": [
+      "__ZN20IOEthernetController36setRealtimeReceiveQueuePacketHandlerEjPFvPvPNS_19IOEthernetAVBPacketEES0_"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x2e87",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 376,
+    "offset": "0xbc0",
+    "site": "0xfffffe000863dbd8",
+    "target": "0xfffffe000ac974a4",
+    "names": [
+      "__ZN20IOEthernetController36setRealtimeReceiveDestinationMACListEjP17IOEthernetAddressi"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x35b1",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 377,
+    "offset": "0xbc8",
+    "site": "0xfffffe000863dbe0",
+    "target": "0xfffffe000ac97d34",
+    "names": [
+      "__ZN20IOEthernetController22transmitTimeSyncPacketEPNS_19IOEthernetAVBPacketEy"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xd982",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 378,
+    "offset": "0xbd0",
+    "site": "0xfffffe000863dbe8",
+    "target": "0xfffffe000ac957d8",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController10Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6f3a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 379,
+    "offset": "0xbd8",
+    "site": "0xfffffe000863dbf0",
+    "target": "0xfffffe000ac957ec",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController11Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x9e44",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 380,
+    "offset": "0xbe0",
+    "site": "0xfffffe000863dbf8",
+    "target": "0xfffffe000ac95800",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController12Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xeaca",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 381,
+    "offset": "0xbe8",
+    "site": "0xfffffe000863dc00",
+    "target": "0xfffffe000ac95814",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController13Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x406d",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 382,
+    "offset": "0xbf0",
+    "site": "0xfffffe000863dc08",
+    "target": "0xfffffe000ac95828",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController14Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xea2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 383,
+    "offset": "0xbf8",
+    "site": "0xfffffe000863dc10",
+    "target": "0xfffffe000ac9583c",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController15Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x3f97",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 384,
+    "offset": "0xc00",
+    "site": "0xfffffe000863dc18",
+    "target": "0xfffffe000ac95850",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController16Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xe1c2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 385,
+    "offset": "0xc08",
+    "site": "0xfffffe000863dc20",
+    "target": "0xfffffe000ac95864",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController17Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xcf32",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 386,
+    "offset": "0xc10",
+    "site": "0xfffffe000863dc28",
+    "target": "0xfffffe000ac95878",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController18Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xb0cb",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 387,
+    "offset": "0xc18",
+    "site": "0xfffffe000863dc30",
+    "target": "0xfffffe000ac9588c",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController19Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5853",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 388,
+    "offset": "0xc20",
+    "site": "0xfffffe000863dc38",
+    "target": "0xfffffe000ac958a0",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController20Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1186",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 389,
+    "offset": "0xc28",
+    "site": "0xfffffe000863dc40",
+    "target": "0xfffffe000ac958b4",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController21Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x1dd7",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 390,
+    "offset": "0xc30",
+    "site": "0xfffffe000863dc48",
+    "target": "0xfffffe000ac958c8",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController22Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xc645",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 391,
+    "offset": "0xc38",
+    "site": "0xfffffe000863dc50",
+    "target": "0xfffffe000ac958dc",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController23Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x165a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 392,
+    "offset": "0xc40",
+    "site": "0xfffffe000863dc58",
+    "target": "0xfffffe000ac958f0",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController24Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x6d55",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 393,
+    "offset": "0xc48",
+    "site": "0xfffffe000863dc60",
+    "target": "0xfffffe000ac95904",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController25Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xbf2",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 394,
+    "offset": "0xc50",
+    "site": "0xfffffe000863dc68",
+    "target": "0xfffffe000ac95918",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController26Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x58d0",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 395,
+    "offset": "0xc58",
+    "site": "0xfffffe000863dc70",
+    "target": "0xfffffe000ac9592c",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController27Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x46a9",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 396,
+    "offset": "0xc60",
+    "site": "0xfffffe000863dc78",
+    "target": "0xfffffe000ac95940",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController28Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x47da",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 397,
+    "offset": "0xc68",
+    "site": "0xfffffe000863dc80",
+    "target": "0xfffffe000ac95954",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController29Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0x5158",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 398,
+    "offset": "0xc70",
+    "site": "0xfffffe000863dc88",
+    "target": "0xfffffe000ac95968",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController30Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa54a",
+    "address_diversity": 1,
+    "pure": false
+  },
+  {
+    "slot": 399,
+    "offset": "0xc78",
+    "site": "0xfffffe000863dc90",
+    "target": "0xfffffe000ac9597c",
+    "names": [
+      "__ZN20IOEthernetController31_RESERVEDIOEthernetController31Ev"
+    ],
+    "auth": 1,
+    "key": 0,
+    "diversity": "0xa0e",
+    "address_diversity": 1,
+    "pure": false
+  }
+]

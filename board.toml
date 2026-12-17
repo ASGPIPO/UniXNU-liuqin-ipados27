@@ -4,7 +4,7 @@ schema_version = 2
 name = "liuqin"
 soc = "SM8475"
 soc_source = "sm8475"
-os_profile = "ipados-27.0.1-24A446"
+os_profile = "macos-27.3-26C5035r"
 description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/128GB)"
 # Maps device package/ to tree/kits/sheng as required by build-sheng-source-storage.py.
 kit = "sheng"
@@ -38,7 +38,7 @@ include = [
 ]
 
 [kernel]
-defconfig = "liuqin_ipados27_defconfig"
+defconfig = "liuqin_macos27_defconfig"
 archives = [
   "build-corecrypto-14.py",
   "build-corecrypto-14.py --namespace",
@@ -46,14 +46,14 @@ archives = [
   "component:ArmCpu",
   "build-libpthread-kernel.py",
   "component:ShengUfs",
-  "build-sheng-source-storage.py --policy-dir scripts/policies/ipados-27.0.1-24A446",
+  "build-sheng-source-storage.py --policy-dir scripts/policies/macos-27.3-26C5035r",
   "component:RamBlock",
   "fetch-liuqin-adreno-firmware.py",
   "build-liuqin-adreno-kits.py",
   "build-adreno740-accelerator.py",
   "component:AppleKeyStoreState",
-  "build-liuqin-ath11k.py",
   "build-liuqin-gop-display-27.py",
+  "build-identity-ethernet.py",
   "build-fileset-release-reference.py --tree . --lto",
 ]
 config_fragments = ["arch:configs/common.config", "soc:configs/sm8475.config", "os:configs/ipados.config"]
@@ -64,7 +64,7 @@ patch_series = [
   "device:patches/xnu-12377/series",
 ]
 
-[kernel.prelink]
+[os_overrides."ipados-27.0.1-24A446".kernel.prelink]
 # Skip sheng-specific stub allowlist during Stage 2 bring-up (liuqin adds
 # verbose-text-console.patch and omits Adreno740, shifting 1 unused stub site
 # in AppleM2ScalerCSCDriver while keeping 2 unresolved / 25 stubbed overall).
@@ -156,9 +156,10 @@ ENABLE_SECUREBOOT = "1"
 DEVICE_MODEL = "liuqin"
 MEMORY_PROTECTION = "TRUE"
 SHIP_MODE = "FALSE"
-BUILDID_STRING = "liuqin-ipados27"
+BUILDID_STRING = "liuqin-macos27"
 
 [bootimg]
+max_image_bytes = 201326592
 dtb = "build/liuqin/liuqin.dtb"
 dtb_node = [
   { path = "/reserved-memory/splash_region", props = [
@@ -167,15 +168,18 @@ dtb_node = [
   ] },
 ]
 
+[bootimg.image]
+ramdisk_compression = "uefi-chunks"
+ramdisk_max_bytes = 199229440
+
 [payload]
 volume = "LIUQINESP"
-size_mib = 160
+size_mib = 256
 timeout = 1
 root_policies = "{tree}/build/sheng-source-storage/root-policies.bin"
 loader = "firmware"
-title = "iPadOS 27 (liuqin)"
+title = "macOS 27.3 (liuqin)"
 dram_size = "0x80000000"
-skip_setup_tool = "scripts/seed-data-skip-setup.py"
 panic_screen = false
 kernel_args = [
   "kt_fixed_zones=120",
@@ -195,7 +199,6 @@ kernel_args = [
   "offline-legacy-phase=4",
   "offline-key-events=1",
   "aks=1",
-  "aks-sls=3",
   "offline-hid-input=1",
   "offline-hid-home=1",
   "touch=4",
@@ -218,65 +221,58 @@ kernel_args = [
   "fb-bgra=1",
   "no-lc=1",
   "gpu-addon=1",
-  "appsync=1",
   "ci-mps=0",
   "log=0",
-  "build-tag=liuqin-b91",
+  "build-tag=lq-mac27",
+  "apfs-boot-shim=1",
   "usb=1",
   "adsp=2",
   "battery=1",
   "audio=5",
-  "wifi=1",
+  "wifi=0",
   "bluetooth=1",
   "log-bluetooth=0",
   "board-clock=3",
-  "vsync=120",
+  "vsync=60",
   "vsync-fixed=1",
   "ca-triple-buffer=1",
   "ca-free-wakeup=1",
   "armcpu-self-ipi=1",
   "armcpu-edge=1",
   "data-persist=2",
-  "disable-watchdogd=1",
-  "lite=1",
 ]
 
 [payload.runtime]
 tool = "scripts/build-boot-runtime.py"
-target = "ios27"
-build = "24A446"
+target = "macos27"
+build = "26C5035r"
 data_gib = 80
-skip_setup = true
+skip_setup = false
+data_seed_tool = "scripts/make-macos-data-seed.py"
+boot_shims = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
-wallpapers = ["ipados27", "ipados27-floating"]
-appsync = true
 audio_tool = "scripts/build-sheng-audio-hal.py"
-audio_target = "arm64e-apple-ios27.0"
+audio_target = "arm64e-apple-macos27.0"
 bluetooth_tool = "scripts/build-bluetooth-userspace.py"
-bluetooth_target = "ios27"
+bluetooth_target = "macos27"
 
-[payload.runtime.launchd_job_environment."com.apple.iconservices.iconservicesagent"]
-FORCE_SOFTWARE_RENDERER = "0"
-CI_ENABLE_METAL_GPU = "0"
+[payload.install]
+title = "Initialize macOS Data and boot"
+confirm = "Erase macOS Data and initialize it from this installation seed?"
+confirm_titles = ["Initialize Data and boot"]
+confirm_args = ["data-reset=1"]
 
 [payload.adt]
-# Matches Apple iPad17,3 (0x8142) from profiles/os/ipados-27.0.1-24A446/profile.toml.
-chip_id = "8142"
-# 8GB variant (0x180000000 high bank 0x800000000..0x980000000, abl.dts memory node):
-#   managed window 0x13FE00000 (5 GiB - 2 MiB) placed by DarwinWindowStart at 0x840004000 inside the
-#   0x840000000..0x97FF00000 run; the free runs below it (0x800000000..0x83AF00000 943 MiB and
-#   0x83B500000..0x83D300000 30 MiB; span 0.98 GiB <= 4 GiB) are adopted via darwinboot-memory-outside
-#   (~5.95 GiB total). Keep low 32-bit DDR (0x80000000..0x100000000) out of the outside table.
-owned_memory_size = "0x13FE00000"
-owned_memory_excluded_ranges = 64
-owned_memory_outside_ranges = 64
-owned_memory_outside_reserved = ["0x80000000:0x80000000"]
+chip_id = "6050"
+loader_inputs = true
+# Leave headroom for firmware allocations within the 8 GB high bank.
+owned_memory_size = "0x100000000"
 packed_data_ramdisk = true
 persistent_data = true
 unique_chip_id = "required"
 
 [adt.product.string]
-model = "J820AP"
+model = "K114cAP"
 artwork-display-gamut = "sRGB"
 
 [adt.product.u32]
@@ -292,11 +288,6 @@ vmm-present = 1
 # SM8475 has no Apple CTRR hardware.
 kernel-ctrr-to-be-enabled = 0
 
-[adt.chosen.bytes]
-# Development-only 48-byte boot-manifest identity (matches UniXNU-cupid bring-up)
-# so native_owner_publish_boot_manifest_seeded() accepts unverified SHNGROOT windows.
-"boot-manifest-hash" = "474b0ce444b41c5380e498960cc30c45f5abd2206808b3ba378278854a0ab90d80c1976832df570c55b8401b9bce093e"
-
 [adt.buttons.string]
 compatible = "buttons"
 device_type = "buttons"
@@ -311,7 +302,7 @@ home-button-type = 2
 unixnu = "../UniXNU"
 
 [package.defconfig]
-"ipados-27.0.1-24A446" = "liuqin_ipados27_defconfig"
+"macos-27.3-26C5035r" = "liuqin_macos27_defconfig"
 
 # The macOS profile already includes the identical console hunks.
 [os_overrides."macos-27.3-26C5035r".kernel]

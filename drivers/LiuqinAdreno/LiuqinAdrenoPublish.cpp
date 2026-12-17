@@ -25,7 +25,7 @@ extern "C" volatile uint32_t native_adreno_table_switches[8];
 /* Strong definitions for optional board hooks declared weak_import in
  * NativeAdrenoPublish/Submit; avoids arm64e chained fixup imports in XnuPrelink. */
 extern "C" int boot_log_export_put(uint32_t, uint32_t, uint32_t, const void *, uint32_t) { return -1; }
-extern "C" kern_return_t iokit_physical_descriptor_close_notify(IOMemoryDescriptor *, void (*)(void *), void *) { return KERN_NOT_SUPPORTED; }
+extern "C" __attribute__((weak)) kern_return_t iokit_physical_descriptor_close_notify(IOMemoryDescriptor *, void (*)(void *), void *) { return KERN_NOT_SUPPORTED; }
 extern "C" { volatile uint32_t native_gpu_dcvs[15]; }
 
 namespace {
@@ -34,18 +34,25 @@ PongCpBackend *gBackend = nullptr;
 void publishMetalAccelerator()
 {
     native_liuqin_gpu_stats[5] = 1;
-    const kern_return_t kext = OSKextLoadKextWithIdentifier("com.apple.iokit.IOGPUFamily");
+#if XNU_TARGET_OS_OSX
+    constexpr auto family = "com.apple.iokit.IOGraphicsFamily";
+    constexpr auto base = "IOAccelerator";
+#else
+    constexpr auto family = "com.apple.iokit.IOGPUFamily";
+    constexpr auto base = "IOAcceleratorES";
+#endif
+    const kern_return_t kext = OSKextLoadKextWithIdentifier(family);
     if (kext) {
         native_liuqin_gpu_stats[6] = uint32_t(kext);
-        IOLog("LIUQIN METAL: IOGPUFamily load failed 0x%x\n", unsigned(kext));
+        IOLog("LIUQIN METAL: %s load failed 0x%x\n", family, unsigned(kext));
         return;
     }
-    const OSSymbol *name = OSSymbol::withCString("IOAcceleratorES");
+    const OSSymbol *name = OSSymbol::withCString(base);
     const OSMetaClass *parent = name ? OSMetaClass::getMetaClassWithName(name) : nullptr;
     OSSafeReleaseNULL(name);
     if (!parent || parent->getClassSize() != 136) {
         native_liuqin_gpu_stats[6] = uint32_t(kIOReturnNotFound);
-        IOLog("LIUQIN METAL: IOAcceleratorES metaclass invalid\n");
+        IOLog("LIUQIN METAL: %s metaclass invalid\n", base);
         return;
     }
     native_liuqin_gpu_stats[5] = 2;
@@ -79,6 +86,9 @@ void publishMetalAccelerator()
     accelerator->setProperty("MetalPluginName", "NativeAdrenoMetal");
     accelerator->setProperty("NativeSandboxGrantProcess", "*");
     accelerator->setProperty("MetalPluginClassName", "NativeAdrenoMetalDevice");
+#if XNU_TARGET_OS_OSX
+    accelerator->setProperty("IOGLBundleName", "AppleMetalOpenGLRenderer");
+#endif
     native_liuqin_gpu_stats[5] = 4;
     if (!accelerator->attach(IOService::getPlatform())) {
         accelerator->release();

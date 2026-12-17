@@ -1,0 +1,334 @@
+# Codemagic CI for Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/128GB).
+#
+# Note: this file lives on `main`, but the Codemagic project branch must stay `main`
+# so that Codemagic finds this configuration file. The workflows check out the
+# device branch they build into $HOME/liuqin-work themselves.
+#
+#   macos27   macOS 27.3 (26C5035r, arm64e) from branch arm-macos27
+#             (snapshot of codex/liuqin-macos27-8g at 8e23d3c; the build uses a random
+#             synthetic unique-chip-id and the macOS 27.3 OS/SystemOS images from the
+#             profile IPSW, plus a fresh 80 GiB macOS Data seed for Setup Assistant).
+#   ipados27  iPadOS 27.0.1 (24A446, arm64e) from main.
+#             For the real chip identity add the secret UNIXNU_UNIQUE_CHIP_ID (hex, e.g.
+#             0x0000043bd9deba52) to Codemagic application environment variables.
+#
+# Free tier: mac_mini_m2 (Apple silicon M2, 8 cores, 12 GB RAM), 500 build minutes /
+# month. Both workflows fit in the 120-minute per-build limit.
+
+workflows:
+  macos27:
+    name: liuqin macOS 27.3 (8 GB)
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    environment:
+      xcode: latest
+      vars:
+        DEVICE_REPO: https://github.com/ASGPIPO/UniXNU-liuqin-ipados27.git
+        DEVICE_BRANCH: arm-macos27
+        UNIXNU_CORE_COMMIT: 8542980d02b4d2cc5c32ee3542de1760b2562aac
+        UEFI_SHENG_COMMIT: b303410c8e401fc9419ae65a024356ed09a438ef
+        MAC_INPUTS_COMMIT: d2e65cc112bf0b4d3e9637c8610b33b0e306f77d
+    scripts:
+      - name: Prepare build tree (device, core, uefi-sheng, macOS inputs)
+        script: |
+          set -euo pipefail
+          export WORK="$HOME/liuqin-work"
+          rm -rf "$WORK"
+          mkdir -p "$WORK"
+
+          # Device repository at the macOS 27.3 8 GB branch.
+          git clone -q --depth 1 --branch "$DEVICE_BRANCH" "$DEVICE_REPO" "$WORK/device"
+
+          # UniXNU core at the pin, with submodules.
+          mkdir -p "$WORK/UniXNU"
+          git -C "$WORK/UniXNU" init -q
+          git -C "$WORK/UniXNU" remote add origin https://github.com/UniXNU/UniXNU.git
+          git -C "$WORK/UniXNU" fetch -q --depth 1 origin "$UNIXNU_CORE_COMMIT"
+          git -C "$WORK/UniXNU" checkout -q FETCH_HEAD
+          git -C "$WORK/UniXNU" submodule update --init --recursive --depth 1
+
+          # macOS ABI JSON and signed volume policies from UniXNU-sheng (sparse: scripts/).
+          mkdir -p "$WORK/mac-inputs"
+          git -C "$WORK/mac-inputs" init -q
+          git -C "$WORK/mac-inputs" remote add origin https://github.com/UniXNU/UniXNU-sheng.git
+          git -C "$WORK/mac-inputs" config core.sparseCheckout true
+          echo scripts > "$WORK/mac-inputs/.git/info/sparse-checkout"
+          git -C "$WORK/mac-inputs" fetch -q --depth 1 origin "$MAC_INPUTS_COMMIT"
+          git -C "$WORK/mac-inputs" checkout -q FETCH_HEAD
+          cp "$WORK"/mac-inputs/scripts/*-26C5035r.json "$WORK/device/scripts/"
+          cp -R "$WORK/mac-inputs/scripts/policies/macos-27.3-26C5035r" "$WORK/device/scripts/policies/"
+
+          # Device-side UniXNU patches.
+          cd "$WORK/UniXNU"
+          shopt -s nullglob
+          for patch in "$WORK"/device/patches/unixnu/*.patch; do
+            echo "Applying $(basename "$patch")"
+            git apply "$patch"
+          done
+
+          # uefi-sheng at the pin and its submodules (excluding Binaries).
+          mkdir -p "$WORK/uefi-sheng"
+          git -C "$WORK/uefi-sheng" init -q
+          git -C "$WORK/uefi-sheng" remote add origin https://github.com/UniXNU/uefi-sheng.git
+          git -C "$WORK/uefi-sheng" fetch -q --depth 1 origin "$UEFI_SHENG_COMMIT"
+          git -C "$WORK/uefi-sheng" checkout -q FETCH_HEAD
+          git -C "$WORK/uefi-sheng" submodule update --init --depth 1 -- \
+            Common/Mu Common/Mu_OEM_Sample Mu_Basecore Silicium-ACPI \
+            Silicon/Silicium/OpensslPkg/Library/OpensslLib/openssl
+
+          # liuqinPkg firmware overlay.
+          UNIXNU_UEFI="$WORK/uefi-sheng" UNIXNU_DEVICE="$WORK/device" \
+            python3 "$WORK/device/scripts/prepare-uefi-overlay.py"
+
+      - name: Install host tools and Rust
+        script: |
+          set -euo pipefail
+          export WORK="$HOME/liuqin-work"
+          brew install openssl@3 llvm lld mtools dtc nasm glslang bison shaderc spirv-tools python@3.13 blacktop/tap/ipsw
+          if ! command -v unifdef >/dev/null; then brew install unifdef; fi
+          if ! command -v rustup >/dev/null; then
+            curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain none
+          fi
+          export PATH="$HOME/.cargo/bin:$PATH"
+          rustup toolchain install 1.98.0 --profile minimal --component rust-src
+          rustup run 1.98.0 rustc --version
+          # Environment for the following steps.
+          {
+            echo "export WORK=\"$WORK\""
+            echo "export PATH=\"$(brew --prefix python@3.13)/libexec/bin:$(brew --prefix llvm)/bin:$(brew --prefix lld)/bin:$(brew --prefix bison)/bin:$(brew --prefix unifdef)/bin:$HOME/.cargo/bin:\$PATH\""
+          } > "$HOME/liuqin-env.sh"
+          . "$HOME/liuqin-env.sh"
+          python3 --version
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Resolve configuration and create macOS Data seed
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu defconfig liuqin_macos27_defconfig -D ../device
+          ./unixnu fetch -D ../device
+          ./unixnu status --json -D ../device > "$HOME/status.json"
+          mkdir -p build
+          PYTHONPATH=scripts python3 - <<'PY'
+          import os, subprocess, sys
+          from pathlib import Path
+          from unixnu.cli import parser
+          from unixnu.config import Context
+          from unixnu.ipsw import Ipsw
+          ctx = Context(parser().parse_args(['build','kernel','-D','../device']))
+          image = Ipsw(ctx).disk_image('OS')
+          cfg = Path('../device/configs/liuqin_macos27_defconfig').read_text()
+          uid = next(line.split('"')[1] for line in cfg.splitlines()
+                     if line.startswith('CONFIG_XNU_OWNER_DATA_VOLUME_UUID='))
+          seed = Path('build/liuqin-data.dbr').resolve()
+          subprocess.run(['sudo', sys.executable, 'scripts/make-macos-data-seed.py',
+                          str(image), str(seed), '--gib', '80', '--volume-uuid', uid], check=True)
+          subprocess.run(['sudo', 'chown', str(os.getuid()), str(seed)], check=True)
+          PY
+
+      - name: Build liuqin.dtb
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/device"
+          python3 scripts/build-liuqin-dtb.py
+
+      - name: Build arm64e macOS 27.3 kernel and prelink
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu build kernel -D ../device
+          REPORT=$(find out/liuqin -path '*/kernel/kernel.json' | head -1)
+          if [ -n "$REPORT" ]; then
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); s,m=d.get("stubbed",{}),d.get("missing",{}); print("mapping_complete:", d.get("mapping_complete"), "allow_missing:", d.get("allow_missing")); print("stubbed targets:", sum(len(v) for v in s.values()), "missing targets:", sum(len(v) for v in m.values()))' "$REPORT"
+          fi
+
+      - name: Build UniXNU EFI package and liuqinPkg UEFI firmware
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu build package -D ../device
+          ./unixnu build firmware -D ../device --uefi ../uefi-sheng
+
+      - name: Build macOS runtime, payload.img and boot.img
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          # Fresh synthetic installation identity, never a physical device ID.
+          seed="0x$(python3 -c 'import secrets; print(secrets.token_hex(8))')"
+          ./unixnu build payload -D ../device --uefi ../uefi-sheng \
+            --unique-chip-id "$seed" --data-ramdisk build/liuqin-data.dbr
+          ./unixnu bootimg -D ../device --uefi ../uefi-sheng \
+            --dtb ../device/build/liuqin/liuqin.dtb
+          ls -lh out/liuqin/*/*/boot/boot.img
+          shasum -a 256 out/liuqin/*/*/boot/boot.img
+    artifacts:
+      - $HOME/liuqin-work/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/boot/boot.img
+      - $HOME/liuqin-work/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/boot/boot.json
+      - $HOME/liuqin-work/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/kernel/kernel.json
+      - $HOME/liuqin-work/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/payload/payload.json
+      - $HOME/liuqin-work/UniXNU/build/liuqin-data.dbr
+      - $HOME/status.json
+
+  ipados27:
+    name: liuqin iPadOS 27.0.1 (8 GB)
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    environment:
+      xcode: latest
+      vars:
+        DEVICE_REPO: https://github.com/ASGPIPO/UniXNU-liuqin-ipados27.git
+        DEVICE_BRANCH: main
+        UNIXNU_CORE_COMMIT: 8542980d02b4d2cc5c32ee3542de1760b2562aac
+        UEFI_SHENG_COMMIT: b303410c8e401fc9419ae65a024356ed09a438ef
+    scripts:
+      - name: Prepare build tree (device, core, uefi-sheng)
+        script: |
+          set -euo pipefail
+          export WORK="$HOME/liuqin-work"
+          rm -rf "$WORK"
+          mkdir -p "$WORK"
+
+          git clone -q --depth 1 --branch "$DEVICE_BRANCH" "$DEVICE_REPO" "$WORK/device"
+
+          mkdir -p "$WORK/UniXNU"
+          git -C "$WORK/UniXNU" init -q
+          git -C "$WORK/UniXNU" remote add origin https://github.com/UniXNU/UniXNU.git
+          git -C "$WORK/UniXNU" fetch -q --depth 1 origin "$UNIXNU_CORE_COMMIT"
+          git -C "$WORK/UniXNU" checkout -q FETCH_HEAD
+          git -C "$WORK/UniXNU" submodule update --init --recursive --depth 1
+
+          cd "$WORK/UniXNU"
+          shopt -s nullglob
+          for patch in "$WORK"/device/patches/unixnu/*.patch; do
+            echo "Applying $(basename "$patch")"
+            git apply "$patch"
+          done
+
+          mkdir -p "$WORK/uefi-sheng"
+          git -C "$WORK/uefi-sheng" init -q
+          git -C "$WORK/uefi-sheng" remote add origin https://github.com/UniXNU/uefi-sheng.git
+          git -C "$WORK/uefi-sheng" fetch -q --depth 1 origin "$UEFI_SHENG_COMMIT"
+          git -C "$WORK/uefi-sheng" checkout -q FETCH_HEAD
+          git -C "$WORK/uefi-sheng" submodule update --init --depth 1 -- \
+            Common/Mu Common/Mu_OEM_Sample Mu_Basecore Silicium-ACPI \
+            Silicon/Silicium/OpensslPkg/Library/OpensslLib/openssl
+
+          UNIXNU_UEFI="$WORK/uefi-sheng" UNIXNU_DEVICE="$WORK/device" \
+            python3 "$WORK/device/scripts/prepare-uefi-overlay.py"
+
+      - name: Install host tools and Rust
+        script: |
+          set -euo pipefail
+          export WORK="$HOME/liuqin-work"
+          brew install openssl@3 llvm lld mtools dtc nasm glslang bison shaderc spirv-tools python@3.13 blacktop/tap/ipsw
+          if ! command -v unifdef >/dev/null; then brew install unifdef; fi
+          if ! command -v rustup >/dev/null; then
+            curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain none
+          fi
+          export PATH="$HOME/.cargo/bin:$PATH"
+          rustup toolchain install 1.98.0 --profile minimal --component rust-src
+          rustup run 1.98.0 rustc --version
+          {
+            echo "export WORK=\"$WORK\""
+            echo "export PATH=\"$(brew --prefix python@3.13)/libexec/bin:$(brew --prefix llvm)/bin:$(brew --prefix lld)/bin:$(brew --prefix bison)/bin:$(brew --prefix unifdef)/bin:$HOME/.cargo/bin:\$PATH\""
+          } > "$HOME/liuqin-env.sh"
+          . "$HOME/liuqin-env.sh"
+          python3 --version
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Resolve configuration and create iPadOS Data seed
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu defconfig liuqin_ipados27_defconfig -D ../device
+          ./unixnu fetch -D ../device
+          ./unixnu status --json -D ../device > "$HOME/status.json"
+          os_image=$(./unixnu ipsw fetch OS -D ../device | tail -1)
+          python3 ../device/scripts/build-liuqin-data-seed.py \
+            --unixnu . --os-image "$os_image" \
+            --output build/liuqin-data.dbr --gib 80 --build 24A446 --skip-setup
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          seed = json.loads(Path('build/liuqin-data.dbr.json').read_text())
+          config = Path('../device/configs/liuqin_ipados27_defconfig')
+          text = config.read_text()
+          if 'CONFIG_XNU_OWNER_DATA_MOUNT=y' not in text:
+              text += 'CONFIG_XNU_OWNER_DATA_MOUNT=y\n'
+          value = f'CONFIG_XNU_OWNER_DATA_VOLUME_UUID="{seed["uuid"]}"'
+          if re.search(r'^CONFIG_XNU_OWNER_DATA_VOLUME_UUID=', text, re.M):
+              text = re.sub(r'^CONFIG_XNU_OWNER_DATA_VOLUME_UUID=.*$', value, text, flags=re.M)
+          else:
+              text += value + '\n'
+          config.write_text(text)
+          print('Bound Data UUID', seed['uuid'], 'seed bytes', seed['bytes'])
+          PY
+          ./unixnu defconfig liuqin_ipados27_defconfig -D ../device
+
+      - name: Build liuqin.dtb and fetch Wi-Fi/ath11k sources
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          (cd "$WORK/device" && python3 scripts/build-liuqin-dtb.py)
+          git clone -q --depth 1 https://github.com/UniXNU/Ath12kWifi.git "$WORK/ath12k-shared"
+          git clone -q --depth 1 --branch v7.0.14 --filter=blob:none --sparse https://github.com/gregkh/linux.git "$WORK/linux-ath11k"
+          git -C "$WORK/linux-ath11k" sparse-checkout set \
+            drivers/net/wireless/ath \
+            drivers/bus/mhi \
+            drivers/soc/qcom \
+            include/linux \
+            include/net \
+            include/uapi/linux \
+            include/kunit \
+            include/crypto \
+            lib
+
+      - name: Build arm64e iPadOS 27 kernel and prelink
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          export LIUQIN_ATH12K_SHARED="$WORK/ath12k-shared"
+          export LIUQIN_LINUX_ATH11K="$WORK/linux-ath11k"
+          cd "$WORK/UniXNU"
+          ./unixnu build kernel -D ../device
+          REPORT=$(find out/liuqin -path '*/kernel/kernel.json' | head -1)
+          if [ -n "$REPORT" ]; then
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); s,m=d.get("stubbed",{}),d.get("missing",{}); print("mapping_complete:", d.get("mapping_complete"), "allow_missing:", d.get("allow_missing")); print("stubbed targets:", sum(len(v) for v in s.values()), "missing targets:", sum(len(v) for v in m.values()))' "$REPORT"
+          fi
+
+      - name: Build UniXNU EFI package and liuqinPkg UEFI firmware
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu build package -D ../device
+          ./unixnu build firmware -D ../device --uefi ../uefi-sheng
+
+      - name: Build runtime, payload.img and boot.img
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu build payload -D ../device --uefi ../uefi-sheng \
+            --unique-chip-id "${UNIXNU_UNIQUE_CHIP_ID:-0x84750A0B0C0D0001}" \
+            --data-ramdisk build/liuqin-data.dbr
+          ./unixnu bootimg -D ../device --uefi ../uefi-sheng \
+            --dtb ../device/build/liuqin/liuqin.dtb
+          ls -lh out/liuqin/*/*/boot/boot.img
+          shasum -a 256 out/liuqin/*/*/boot/boot.img
+    artifacts:
+      - $HOME/liuqin-work/UniXNU/out/liuqin/ipados-27.0.1-24A446/liuqin_ipados27/boot/boot.img
+      - $HOME/liuqin-work/UniXNU/out/liuqin/ipados-27.0.1-24A446/liuqin_ipados27/kernel/kernel.json
+      - $HOME/liuqin-work/UniXNU/out/liuqin/ipados-27.0.1-24A446/liuqin_ipados27/payload/payload.json
+      - $HOME/liuqin-work/UniXNU/build/liuqin-data.dbr
+      - $HOME/status.json

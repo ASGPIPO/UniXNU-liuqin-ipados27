@@ -176,6 +176,76 @@ workflows:
       - $HOME/liuqin-work/UniXNU/build/liuqin-data.dbr
       - $HOME/status.json
 
+  macos27-userdata:
+    name: liuqin macOS 27.3 root image (userdata-root.img)
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    environment:
+      xcode: latest
+      vars:
+        DEVICE_REPO: https://github.com/ASGPIPO/UniXNU-liuqin-ipados27.git
+        DEVICE_BRANCH: arm-macos27
+        UNIXNU_CORE_COMMIT: 8542980d02b4d2cc5c32ee3542de1760b2562aac
+    scripts:
+      - name: Prepare build tree (device, core)
+        script: |
+          set -euo pipefail
+          export WORK="$HOME/liuqin-work"
+          rm -rf "$WORK"
+          mkdir -p "$WORK"
+
+          git clone -q --depth 1 --branch "$DEVICE_BRANCH" "$DEVICE_REPO" "$WORK/device"
+
+          mkdir -p "$WORK/UniXNU"
+          git -C "$WORK/UniXNU" init -q
+          git -C "$WORK/UniXNU" remote add origin https://github.com/UniXNU/UniXNU.git
+          git -C "$WORK/UniXNU" fetch -q --depth 1 origin "$UNIXNU_CORE_COMMIT"
+          git -C "$WORK/UniXNU" checkout -q FETCH_HEAD
+          git -C "$WORK/UniXNU" submodule update --init --recursive --depth 1
+
+          cd "$WORK/UniXNU"
+          shopt -s nullglob
+          for patch in "$WORK"/device/patches/unixnu/*.patch; do
+            echo "Applying $(basename "$patch")"
+            git apply "$patch"
+          done
+
+      - name: Install host tools
+        script: |
+          set -euo pipefail
+          brew install python@3.13 blacktop/tap/ipsw
+          {
+            echo "export WORK=\"$HOME/liuqin-work\""
+            echo "export PATH=\"$(brew --prefix python@3.13)/libexec/bin:\$PATH\""
+          } > "$HOME/liuqin-env.sh"
+          . "$HOME/liuqin-env.sh"
+          python3 --version
+          sw_vers
+          xcodebuild -version
+          test -x /usr/bin/aea && echo "/usr/bin/aea present"
+          df -h "$HOME"
+
+      - name: Build macOS 27.3 userdata-root.img (SHNGROOT: OS, SystemOS, App)
+        script: |
+          set -euo pipefail
+          . "$HOME/liuqin-env.sh"
+          cd "$WORK/UniXNU"
+          ./unixnu defconfig liuqin_macos27_defconfig -D ../device
+          ./unixnu fetch -D ../device
+          ./unixnu status --json -D ../device > "$HOME/status.json"
+          ./unixnu userdata -D ../device
+          DIR="$WORK/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/userdata"
+          cat "$DIR/userdata-root.json"
+          ls -lh "$DIR/userdata-root.img"
+          mkdir -p "$DIR/parts"
+          split -b 1900m -d -a 2 "$DIR/userdata-root.img" "$DIR/parts/chunk-"
+          shasum -a 256 "$DIR"/parts/chunk-* | tee "$DIR/parts/SHA256SUMS.txt"
+          ls -lh "$DIR/parts"
+    artifacts:
+      - $HOME/liuqin-work/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/userdata/userdata-root.json
+      - $HOME/liuqin-work/UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27/userdata/parts/*
+      - $HOME/status.json
+
   ipados27:
     name: liuqin iPadOS 27.0.1 (8 GB)
     instance_type: mac_mini_m2

@@ -11,3 +11,4 @@ vmwait-dyld-pager-source-release.patch
 liuqin-appsync-runtime.patch
 sheng-appsync-user-trust.patch
 sheng-wifi-association-event.patch
+liuqin-desktop-diag.patch

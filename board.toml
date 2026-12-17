@@ -53,6 +53,7 @@ archives = [
   "build-adreno740-accelerator.py",
   "component:AppleKeyStoreState",
   "build-liuqin-gop-display-27.py",
+  "build-identity-ethernet.py",
   "build-fileset-release-reference.py --tree . --lto",
 ]
 config_fragments = ["arch:configs/common.config", "soc:configs/sm8475.config", "os:configs/ipados.config"]

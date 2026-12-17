@@ -179,30 +179,9 @@ jobs:
         working-directory: device
         run: python3 scripts/build-liuqin-dtb.py
 
-      - name: Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
-        id: wifi-src
-        run: |
-          git init -q ath12k-shared
-          git -C ath12k-shared fetch --depth 1 https://github.com/UniXNU/Ath12kWifi.git 9b1a49c5b6590898cdbc332803669d9592a8a15f
-          git -C ath12k-shared checkout --detach FETCH_HEAD
-          git clone --depth 1 --branch v7.0.14 --filter=blob:none --sparse https://github.com/gregkh/linux.git linux-ath11k
-          git -C linux-ath11k sparse-checkout set \
-            drivers/net/wireless/ath \
-            drivers/bus/mhi \
-            drivers/soc/qcom \
-            include/linux \
-            include/net \
-            include/uapi/linux \
-            include/kunit \
-            include/crypto \
-            lib
-
       - name: Build arm64e macOS 27.3 kernel & MH_FILESET prelink
         id: kernel
         working-directory: UniXNU
-        env:
-          LIUQIN_ATH12K_SHARED: ${{ github.workspace }}/ath12k-shared
-          LIUQIN_LINUX_ATH11K: ${{ github.workspace }}/linux-ath11k
         run: ./unixnu build kernel -D ../device
 
       - name: Prelink mapping summary
@@ -256,7 +235,7 @@ jobs:
         if: steps.bootimg.outcome == 'success'
         run: |
           cd UniXNU/out/liuqin/macos-27.3-26C5035r/liuqin_macos27
-          tar -cf - boot/boot.img kernel/kernel.json payload/payload.json -C "$GITHUB_WORKSPACE/UniXNU/build" liuqin-data.dbr |
+          tar -cf - boot/boot.img boot/boot.json kernel/kernel.json payload/payload.json -C "$GITHUB_WORKSPACE/UniXNU/build" liuqin-data.dbr |
             "$(brew --prefix openssl@3)/bin/openssl" cms -encrypt -aes256 -binary -stream -outform DER \
               -out "$RUNNER_TEMP/boot.tar.cms" "$GITHUB_WORKSPACE/device/.github/build-output.pem"
 

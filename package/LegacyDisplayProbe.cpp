@@ -677,7 +677,9 @@ void native_legacy_display_late_probe(void) {
     sheng_battery_probe();
     sheng_audio_probe();
     liuqin_adreno_start_optional();
+#if !XNU_TARGET_OS_OSX
     if (liuqin_wifi_start_optional) liuqin_wifi_start_optional();
+#endif
     if (sheng_bluetooth_probe) sheng_bluetooth_probe();
     sheng_buttons_probe();
     sheng_backlight_probe();
@@ -781,3 +783,11 @@ void native_legacy_display_late_probe(void) {
     native_legacy_display_checkpoint();
 }
 }
+
+#if XNU_TARGET_OS_OSX
+// macOS XNU calls this optional diagnostic hook before exit1.
+extern "C" void native_exit_trace(int pid,const char *name,int status) {
+    if(name && (!strcmp(name,"WindowServer") || !strcmp(name,"loginwindow")))
+        printf("exit-trace: pid %d %s status %d\n",pid,name,status);
+}
+#endif

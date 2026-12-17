@@ -912,7 +912,7 @@ if aes_abi_path.is_file() and aes_src.is_file():
 wifi_build = ROOT / 'build/liuqin-wifi'
 wifi_shared = Path(os.environ.get('LIUQIN_ATH12K_SHARED') or '')
 wifi_linked = wifi_build / 'LiuqinAth11k-linked.o'
-if wifi_linked.is_file() and (wifi_shared / 'include/nw_abi.h').is_file():
+if not MACOS and wifi_linked.is_file() and (wifi_shared / 'include/nw_abi.h').is_file():
     wifi_flags = ('-Os', '-I', str(wifi_build), '-I', str(wifi_shared / 'include'), '-I', str(ROOT / 'kits/ArmSmmu4K'), '-I', str(KITS))
     compile_cpp(DEVICE / 'drivers/LiuqinWifi/LiuqinWifiPlatform.cpp', board_dir / 'LiuqinWifiPlatform.o', wifi_flags)
     compile_cpp(KITS / 'WifiNet.cpp', board_dir / 'WifiNet.o', wifi_flags)

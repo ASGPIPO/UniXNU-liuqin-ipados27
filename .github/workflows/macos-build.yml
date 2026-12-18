@@ -11,13 +11,14 @@ on:
           - macos-26
           - macos-26-intel
       steps:
-        description: "Build scope: full (kernel + firmware + payload + boot.img) or kernel"
+        description: "Full image, kernel only, or a disposable RAM desktop Data seed"
         required: false
         default: "full"
         type: choice
         options:
           - full
           - kernel
+          - ram
 
 permissions:
   contents: read
@@ -43,6 +44,7 @@ jobs:
       UNIXNU_DEVICE: ${{ github.workspace }}/device
       UNIXNU_UEFI: ${{ github.workspace }}/uefi-sheng
       GITHUB_TOKEN: ${{ github.token }}
+      SCOPE: ${{ inputs.steps }}
     steps:
       - name: Select newest Xcode 26 SDK
         run: |
@@ -148,6 +150,10 @@ jobs:
 
       - name: Install host tools
         run: |
+          if [[ "$SCOPE" == ram ]]; then
+            brew install openssl@3 blacktop/tap/ipsw dtc
+            exit 0
+          fi
           brew install openssl@3 llvm lld mtools dtc nasm glslang bison shaderc spirv-tools blacktop/tap/ipsw
           echo "$(brew --prefix llvm)/bin" >> "$GITHUB_PATH"
           echo "$(brew --prefix lld)/bin" >> "$GITHUB_PATH"
@@ -181,10 +187,12 @@ jobs:
         working-directory: UniXNU
         run: |
           ./unixnu defconfig liuqin_macos27_defconfig -D ../device
+          if [[ "$SCOPE" == ram ]]; then exit 0; fi
           ./unixnu fetch -D ../device
           ./unixnu status --json -D ../device > "$RUNNER_TEMP/status.json"
 
       - name: Resolve the pinned kernelcache before the Ethernet ABI check
+        if: inputs.steps != 'ram'
         working-directory: UniXNU
         run: |
           PYTHONPATH=scripts python3 - <<'PY'
@@ -198,13 +206,13 @@ jobs:
               print(f'UNIXNU_KERNELCACHE={cache}', file=environment)
           PY
 
-      - name: Create macOS Data seed for Setup Assistant
-        if: inputs.steps == 'full'
+      - name: Create macOS Data seed
+        if: inputs.steps == 'full' || inputs.steps == 'ram'
         working-directory: UniXNU
         run: |
           mkdir -p build
           PYTHONPATH=scripts python3 - <<'PY'
-          import os, subprocess, sys, tomllib
+          import json, os, secrets, subprocess, sys
           from pathlib import Path
           from unixnu.cli import parser
           from unixnu.config import Context
@@ -214,11 +222,32 @@ jobs:
           cfg = Path('../device/configs/liuqin_macos27_defconfig').read_text()
           uid = next(line.split('"')[1] for line in cfg.splitlines()
                      if line.startswith('CONFIG_XNU_OWNER_DATA_VOLUME_UUID='))
-          seed = Path('build/liuqin-data.dbr').resolve()
+          ram = os.environ['SCOPE'] == 'ram'
+          seed = Path('build/ram-data.dbr' if ram else 'build/liuqin-data.dbr').resolve()
+          flags, account = [], None
+          if ram:
+              subprocess.run(['git','apply','../device/patches/ram-desktop.patch'],check=True)
+              flags = ['--user-stdin', '--skip-setup', '--auto-login']
+              account = json.dumps({'name':'unixnu','password':secrets.token_hex(16)}).encode()
           subprocess.run(['sudo',sys.executable,'scripts/make-macos-data-seed.py',
-                          image,seed,'--gib','80','--volume-uuid',uid],check=True)
+                          image,seed,'--gib','2' if ram else '80','--volume-uuid',uid,*flags],input=account,check=True)
           subprocess.run(['sudo','chown',str(os.getuid()),seed],check=True)
           PY
+
+      - name: Encrypt the disposable desktop volume
+        if: inputs.steps == 'ram'
+        run: |
+          tar -C UniXNU/build -cf - ram-data.dbr |
+            "$(brew --prefix openssl@3)/bin/openssl" cms -encrypt -aes256 -binary -stream -outform DER \
+              -out "$RUNNER_TEMP/ram.tar.cms" device/.github/build-output.pem
+
+      - uses: actions/upload-artifact@v4
+        if: inputs.steps == 'ram'
+        with:
+          name: liuqin-macos27-ram
+          path: ${{ runner.temp }}/ram.tar.cms
+          if-no-files-found: error
+          retention-days: 1
 
       - name: Preserve encrypted Data seed if later steps fail
         if: inputs.steps == 'full'
@@ -235,11 +264,13 @@ jobs:
           retention-days: 3
 
       - name: Build liuqin.dtb
+        if: inputs.steps != 'ram'
         id: dtb
         working-directory: device
         run: python3 scripts/build-liuqin-dtb.py
 
       - name: Build arm64e macOS 27.3 kernel & MH_FILESET prelink
+        if: inputs.steps != 'ram'
         id: kernel
         working-directory: UniXNU
         run: ./unixnu build kernel -D ../device
